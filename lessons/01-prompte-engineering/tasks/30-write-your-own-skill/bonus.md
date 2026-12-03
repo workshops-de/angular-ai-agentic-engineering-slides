@@ -1,0 +1,1 @@
+- **Add a validation script** Put a script into `scripts/` that checks the result, for example naming rules or forbidden imports. Tell the agent in `SKILL.md` to run it and to fix all findings before it finishes.

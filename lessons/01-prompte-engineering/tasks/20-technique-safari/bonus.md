@@ -1,0 +1,1 @@
+- **Find the contradiction** Compare what `SKILL.md` says about forms with what `references/signal-forms.md` says. How should an agent decide? Rewrite one of the two sentences so that they fit together.

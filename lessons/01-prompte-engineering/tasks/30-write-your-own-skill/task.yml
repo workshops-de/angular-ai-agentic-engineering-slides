@@ -1,0 +1,12 @@
+title: Write your own skill
+position: 30
+category: Prompt Engineering
+preparation: false
+estimated_time_in_minutes: 45
+always_unlocked: false
+git_tag_completed: solution--prompt-engineering-own-skill
+
+# German translations: *.de.md next to each file, title below
+translations:
+  de:
+    title: 'Schreib deinen eigenen Skill'

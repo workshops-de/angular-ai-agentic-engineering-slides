@@ -1,0 +1,1 @@
+- **Finde den Widerspruch** Vergleiche, was `SKILL.md` über Formulare sagt, mit dem, was `references/signal-forms.md` sagt. Wie soll sich ein Agent entscheiden? Formuliere einen der beiden Sätze so um, dass beide zusammenpassen.

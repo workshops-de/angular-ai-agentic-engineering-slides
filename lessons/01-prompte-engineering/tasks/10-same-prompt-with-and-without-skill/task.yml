@@ -1,0 +1,12 @@
+title: Same prompt, with and without a skill
+position: 10
+category: Prompt Engineering
+preparation: false
+estimated_time_in_minutes: 45
+always_unlocked: false
+git_tag_completed: solution--prompt-engineering-compare-skill
+
+# German translations: *.de.md next to each file, title below
+translations:
+  de:
+    title: 'Gleicher Prompt, mit und ohne Skill'

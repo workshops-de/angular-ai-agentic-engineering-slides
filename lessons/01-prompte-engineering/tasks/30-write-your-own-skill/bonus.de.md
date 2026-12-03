@@ -1,0 +1,1 @@
+- **Prüfskript ergänzen** Lege in `scripts/` ein Skript ab, das das Ergebnis prüft, zum Beispiel Namensregeln oder verbotene Importe. Weise den Agenten in `SKILL.md` an, es auszuführen und alle Funde zu beheben, bevor er fertig ist.
