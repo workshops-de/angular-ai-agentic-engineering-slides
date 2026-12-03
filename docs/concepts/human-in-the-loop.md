@@ -1,8 +1,10 @@
-# Didaktisches Konzept: Loop Engineering für Angular
+# Didaktisches Konzept: Human in the loop
 
 Status: Entwurf zur Abstimmung. Stand: 2026-12-03.
 
 Recherche mit Quellen: [Loop Engineering für Angular Teams](<../research/reports/Loop Engineering für Angular Teams.md>). Vorgänger: [Prompt Engineering mit Skills](./skills.md).
+
+Titel der Lesson: **Angular - Human in the loop**. Loop Engineering bleibt der Begriff, den die Lesson erklärt.
 
 ## 1. Zielgruppe und Lernziele
 
