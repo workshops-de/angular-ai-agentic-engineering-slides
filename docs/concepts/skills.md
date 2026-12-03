@@ -16,7 +16,7 @@ Am Ende können die Teilnehmenden:
 
 Der Block ist der **Einstieg**: Er setzt kein Wissen über Context Engineering voraus, sondern motiviert es.
 
-## 2. Dramaturgie (ca. 4 Stunden 50 plus Pausen)
+## 2. Dramaturgie (ca. 5 Stunden 30 plus Pausen)
 
 Grundsatz: Wir bauen Fähigkeiten auf und lassen Zeit zum Anwenden und Auswerten. Die Zeiten sind Richtwerte.
 
@@ -36,10 +36,10 @@ Brücke zum nächsten Thema: Formulieren ist Prompt Engineering, die Frage, wann
 |---|-----------|-----------|------|-----|
 | 0 | Einstieg und Briefing | Woran erkenne ich "besser"? | Slides | 20 |
 | 1 | **Task 1:** Gleicher Prompt, mit und ohne Skill | Merkt man einen Unterschied? | Übung + Auswertung | 45 |
-| 2 | Brücke: Kontext | Was hat da gewirkt? | Slides | 15 |
+| 2 | Subsection "The context window" | Was sieht das Modell, und warum ist das begrenzt? | Slides + Verständnisfrage | 35 |
 | 3 | Kapitel AGENTS.md | Was soll der Agent immer wissen? | Slides + Verständnisfrage | 25 |
 | 4 | Kapitel Agent Skills | Was braucht er nur manchmal? | Slides + Demo | 45 |
-| 5 | Prompt-Techniken mit **Task 2** (Technik-Safari) | Wie schreibt man den Inhalt? | Slides + Übung | 55 |
+| 5 | Prompt-Techniken mit **Task 2** (Technik-Safari) | Wie schreibt man den Inhalt? | Slides + Übung | 75 |
 | 6 | Wohin gehört das? | Prompt, AGENTS.md oder Skill? | Aktivierungs-Slide | 20 |
 | 7 | **Task 3:** Eigenen Skill schreiben und testen | Wie mache ich das selbst? | Übung | 45 |
 | 8 | Skills vorstellen, Abschluss | Was haben die anderen gebaut? | Präsentation | 20 |
@@ -138,12 +138,11 @@ Kernaussagen:
 
 Gezeigt statt als Aufgabe, weil Anzeige und Verhalten je Agent verschieden sind.
 
-Abbildungen und Screenshots:
+Abbildungen (gezeichnet, ohne Screenshots):
 
-1. Schaubild zur Tabelle oben: was jeweils im Context Window landet.
-2. Screenshot: Kontext-Belegung vor und nach der Aktivierung (z. B. `/context` in Claude Code).
-3. Screenshot: welche Referenzdateien der Agent gelesen hat.
-4. Demo: derselbe Auftrag ohne expliziten Aufruf. Greift der Skill von selbst?
+1. Die drei Stufen mit Tokenzahlen.
+2. "Progressive disclosure, live": das Context Window in drei Zuständen (Sessionstart, Aufruf, gelesene Referenzen) am Beispiel von Task 1.
+3. Optional live: derselbe Auftrag ohne expliziten Aufruf. Greift der Skill von selbst?
 
 Kontext auslagern:
 
@@ -152,8 +151,6 @@ Kontext auslagern:
 | `references/` | nur die gelesenen Dateien |
 | `scripts/` | nur die Ausgabe, nicht der Code (solange der Agent das Skript nicht liest) |
 | Subagent, z. B. `context: fork` | nur das Ergebnis; toolabhängig |
-
-Je Screenshot dazuschreiben, aus welchem Tool er stammt.
 
 ### Skills im Team
 
@@ -205,7 +202,7 @@ Trainer-Hinweise:
 
 - Ergebnisse streuen, auch wegen unterschiedlicher Tools und Modelle. In Paaren arbeiten und im Plenum sammeln.
 - Verglichen wird je Person mit und ohne Skill, nicht Tool gegen Tool.
-- Das Übungsrepository enthält **kein KI-Setup**. Auch persönliche, globale Skills, Regeln und MCP-Server deaktivieren lassen.
+- Das Übungsrepository enthält **kein KI-Setup**. Das Deaktivieren persönlicher Skills, Regeln und MCP-Server steht bewusst nicht in der Aufgabe, weil die Teilnehmenden es noch nicht kennen.
 
 ### Task 2: Technik-Safari (30 min)
 
