@@ -1,0 +1,12 @@
+title: Triage (optional)
+position: 50
+category: Human in the loop
+preparation: false
+estimated_time_in_minutes: 30
+always_unlocked: false
+git_tag_completed: solution--human-in-the-loop-triage
+
+# German translations: *.de.md next to each file, title below
+translations:
+  de:
+    title: 'Triage (optional)'
