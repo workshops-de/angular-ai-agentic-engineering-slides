@@ -161,7 +161,7 @@ Bewusst knapp formuliert, damit es etwas zu klären gibt:
 
 > Ich möchte ein Reading Board. Ich suche ein Buch und ziehe es auf das Board. Dort sehe ich, was ich noch lesen möchte, was ich gerade lese und was ich fertig gelesen habe. Alles bleibt lokal im Browser. Nutze für Drag and Drop das Angular CDK.
 
-Rahmen: Das Angular CDK (Drag and Drop) steht im Prompt. Speicherung im Local Storage, keine Persistenz über die API. Eine Musterlösung gibt es nicht und braucht es nicht.
+Rahmen: Das Angular CDK (Drag and Drop) steht im Prompt. Speicherung im Local Storage, keine Persistenz über die API. Eine Musterlösung gibt es noch nicht. Sie ist später möglich; die `git_tag_completed` sind in den Tasks schon deklariert.
 
 Offene Punkte (nur für Trainer:innen):
 
@@ -210,7 +210,7 @@ Partner:in testet die App und schreibt eine knappe Meldung (Bug oder Wunsch) als
 |----------|--------------|
 | `ki-software-engineer-slides/lessons/07-agents-skills/tasks` (Requirements, Red, Green, Refactor, Abschluss) | als Beispiel für einen eigenen Flow in Abschnitt 7 |
 | `ki-software-engineer-slides/lessons/06-context-engineering` | Gliederung übernehmen, Inhalt neu |
-| Kanban Reading Board aus früheren Workshops | nur die Idee, als Prompt; ohne Musterlösung |
+| Kanban Reading Board aus früheren Workshops | nur die Idee, als Prompt; Musterlösung vorerst offen |
 
 ## 6. Vorbereitung
 
