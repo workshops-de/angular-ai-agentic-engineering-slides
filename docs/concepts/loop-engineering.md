@@ -95,6 +95,8 @@ Anschluss an die Subsection "The context window" aus der Skills-Lesson. Dort gin
 
 Brücke zu den Frameworks: Ihre Artefakte und Session-Schnitte sind angewandtes Context Engineering. Pocock hält Grilling, Spec und Tickets in **einem** Context Window und baut danach je Ticket mit frischem Kontext.
 
+Keine eigene Aufgabe: Beobachtet wird in Task 3 und 4.
+
 Verständnisfrage: "Ihr startet eine neue Session für Ticket 2. Was weiß der Agent noch, und woher?"
 
 Die Folien aus `ki-software-engineer-slides/lessons/06-context-engineering` sind nur ein Gerüst. Die Aussage zur 60-%-Grenze nicht ohne Beleg übernehmen.
@@ -155,9 +157,9 @@ Briefing vor Task 2:
 
 Bewusst knapp formuliert, damit es etwas zu klären gibt:
 
-> Ich möchte ein Reading Board. Ich suche ein Buch und ziehe es auf das Board. Dort sehe ich, was ich noch lesen möchte, was ich gerade lese und was ich fertig gelesen habe. Alles bleibt lokal im Browser.
+> Ich möchte ein Reading Board. Ich suche ein Buch und ziehe es auf das Board. Dort sehe ich, was ich noch lesen möchte, was ich gerade lese und was ich fertig gelesen habe. Alles bleibt lokal im Browser. Nutze für Drag and Drop das Angular CDK.
 
-Rahmen: Drag and Drop, Speicherung im Local Storage, keine Persistenz über die API.
+Rahmen: Das Angular CDK (Drag and Drop) steht im Prompt. Speicherung im Local Storage, keine Persistenz über die API. Eine Musterlösung gibt es nicht und braucht es nicht.
 
 Offene Punkte (nur für Trainer:innen):
 
@@ -206,7 +208,7 @@ Partner:in testet die App und schreibt eine knappe Meldung (Bug oder Wunsch) als
 |----------|--------------|
 | `ki-software-engineer-slides/lessons/07-agents-skills/tasks` (Requirements, Red, Green, Refactor, Abschluss) | als Beispiel für einen eigenen Flow in Abschnitt 7 |
 | `ki-software-engineer-slides/lessons/06-context-engineering` | Gliederung übernehmen, Inhalt neu |
-| Kanban Reading Board aus früheren Workshops | als Anforderung; altes Material liegt nicht in diesem Repo |
+| Kanban Reading Board aus früheren Workshops | nur die Idee, als Prompt; ohne Musterlösung |
 
 ## 6. Vorbereitung
 
@@ -218,6 +220,5 @@ Partner:in testet die App und schreibt eine knappe Meldung (Bug oder Wunsch) als
 
 ## 7. Offene Punkte
 
-- Context Engineering: Abschnitt dieser Lesson (so wie hier) oder eigene Lesson davor?
 - Position der Lesson im Kurs und Zeitbudget.
 - `docs/lessons.md` ist leer und sollte vor dem Anlegen der Lesson-Dateien gefüllt werden.
