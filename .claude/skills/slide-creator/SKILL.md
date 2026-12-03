@@ -1,156 +1,122 @@
 ---
 name: slide-creator
-description: Sichert Aktualisierungen der Workshop-Folien in Google Slides ab, bevor sie freigegeben werden. Fragt nach der betroffenen Präsentation und einer kurzen Beschreibung der inhaltlichen Änderung, durchsucht die Folien per Google Slides MCP nach passenden Treffern, bietet direkte Deep-Links zu den Kandidaten-Folien zur Scope-Prüfung an und fragt abschließend kurz, ob das 4-MAT-Lernprinzip berücksichtigt wurde. Auslöser: "Slides aktualisieren", "Slide-Update prüfen", "Folien absichern", "Google Slides Review", "hat sich was an den Folien geändert".
+description: Erstellt und überarbeitet Workshop-Folien in Google Slides didaktisch sauber. Nutze diesen Skill immer, wenn Folien, Slides, ein Foliensatz, ein Kapitel oder eine Sektion für eine Lesson neu gebaut, ergänzt, umsortiert, aktualisiert oder geprüft werden sollen, auch wenn nur "mach Slides dazu" gesagt wird. Auslöser: "Slides erstellen", "Folien bauen", "Slides aktualisieren", "Slide-Update prüfen", "Folien absichern", "Google Slides Review".
 ---
 
-# SKILL.md
+# Slide Creator
 
-## Vorbedingung
+Folien sollen Wissen verankern, nicht Aufgaben beschreiben. Die Teilnehmenden
+müssen verstehen, **was** ein Mittel ist und **warum** es existiert, bevor sie
+damit arbeiten.
 
-Bevor du etwas an den [Lessons](../../../lessons/) veränderst musst du `git submodule update sample-solution` ausführen und sicherstellen, dass die Musterlösung im `solution`-Branch aktuell ist.
+## Vorbereitung
 
-## Google Slides Workshop Teacher
+1. **Präsentation bestimmen.** Lies `lessons/<lesson>/lesson.yml`, Feld
+   `google_slide_id`. Fehlt der Eintrag, höre auf und frage nach.
+2. **Musterlösung prüfen**, nur wenn das Repo das Submodule `sample-solution`
+   hat: `git submodule update sample-solution`, Stand im Branch `solution`
+   prüfen. Ohne Submodule entfällt der Schritt.
+3. **Ist-Stand lesen.** Folien samt Text lesen, bevor du etwas änderst. Andere
+   arbeiten in derselben Präsentation. Vorhandene Folien löschst oder
+   überschreibst du nur nach Absprache.
 
-Review-Workflow für Änderungen an den Google-Slides-Präsentationen des Angular
-Workshops. Nutzt ausschließlich die Google Slides MCP-Tools
-(`get_presentation`, `summarize_presentation`, `get_page`) — keine eigene
-Driver-Software nötig, da die Präsentationen direkt über MCP ansteuerbar sind.
+## Ablauf wählen
 
-### Bekannte Präsentationen
+| Anlass | Ablauf |
+|--------|--------|
+| Neue Folien, neues Kapitel, größerer Umbau | A |
+| Bestehende Folien prüfen oder punktuell ändern | B |
 
-Lies in die `lesson.yml` in `lessons/<lesson>/lesson.yml`.
-In ihr steht die ID der Google Slide die du bearbeitest.
-Hör auf, wenn du keinen Eintrag findest.
+## A: Neu erstellen
 
-```yml
-# Example lesson.yml
-google_slide_id: 1fCXthDv9hMFrTPhfDUAkKd3BgmNsiVe_eOwgSkhsU30
-```
+1. **Didaktik lesen:** [references/didactics.md](references/didactics.md).
+2. **Gliederung vorlegen**, noch ohne Folien zu bauen: je Sektion Leitfrage,
+   Folien mit Kernaussage, übernommen oder neu. Auf Bestätigung warten. Ein
+   falscher roter Faden kostet nach dem Bauen ein Vielfaches.
+3. **Vorhandenes Material suchen** (andere Decks, Submodule mit Slides,
+   Lesson-Texte) und nutzen.
+4. **Fakten prüfen.** Daten, Zahlen und Versionsangaben an der Originalquelle
+   bestätigen. Nicht Bestätigtes weglassen oder kennzeichnen.
+5. **Bauen** nach den Regeln unter "Folien bauen".
+6. **Sichtprüfung** (siehe unten).
+7. **Übergeben:** Folienbereiche je Sektion mit Deep-Link, offene Punkte, was
+   nicht geprüft wurde.
 
-### Ablauf
+## B: Prüfen und ändern
 
-1. **Präsentation klären.** Wenn der Nutzer sie nicht schon genannt hat: nach
-   der betroffenen Präsentation aus obiger Tabelle fragen (per
-   `AskUserQuestion`, Optionen = die vier Namen).
+1. **Änderung klären:** Was hat sich inhaltlich geändert?
+2. **Kandidaten suchen:** Folientext und Sprechernotizen durchsuchen, lieber zu
+   breit als zu eng.
+3. **Kandidaten vorlegen**, je mit Foliennummer, Auszug und Deep-Link
+   `https://docs.google.com/presentation/d/<presentationId>/edit#slide=id.<slideId>`.
+   Den Scope bestätigen lassen.
+4. **Gegen [didactics.md](references/didactics.md) prüfen** und Lücken nennen.
+5. **Umsetzen**, wenn verlangt. Danach Sichtprüfung.
 
-2. **Änderung klären.** Kurz erfragen, was sich inhaltlich am Lesson-Content
-   geändert hat (Thema, Stichworte, neuer/entfernter Abschnitt). Das ist die
-   Grundlage für die Scope-Suche — ohne Beschreibung keine sinnvolle
-   Eingrenzung möglich.
+## Folien bauen
 
-3. **Folien durchsuchen.**
-   `summarize_presentation(presentationId, include_notes: true)` aufrufen.
-   Das liefert pro Folie `slideNumber`, `slideId` und den vollständigen
-   Text-Content (inkl. Sprechernotizen). Die vom Nutzer genannten
-   Stichworte/Themen gegen diesen Text abgleichen (Titel, Bulletpoints,
-   Notizen) und eine Kandidatenliste der thematisch passenden Folien
-   erstellen — lieber zu breit als zu eng, die endgültige Eingrenzung macht
-   der Nutzer in Schritt 4.
+- Foliensprache ist **Englisch**. Die Absprache mit dem Nutzer läuft auf Deutsch.
+- Titel kurz und einzeilig.
+- Aufzählungen: höchstens 4 Punkte, je höchstens 70 Zeichen.
+- Was nicht auf die Folie passt, gehört in die Sprechernotizen.
+- Zusammenhänge, Abläufe und Vergleiche als Grafik oder Tabelle zeigen.
+- Platzhalter für fehlendes Material sichtbar mit `TODO` markieren.
 
-4. **Kandidaten mit Links vorlegen.** Für jede Kandidaten-Folie einen
-   Deep-Link im Format
-   `https://docs.google.com/presentation/d/<presentationId>/edit#slide=id.<slideId>`
-   ausgeben, zusammen mit Foliennummer und einem kurzen Auszug (Titel oder
-   erste Zeile), damit der Nutzer ohne Klicken schon grob einschätzen kann.
-   Den Nutzer fragen, welche der Kandidaten tatsächlich im Scope der
-   Aktualisierung liegen (z. B. mit `AskUserQuestion`,
-   `multiSelect: true`, Optionen = die Kandidatenfolien).
+| Layout          | Wann verwenden                                          |
+| --------------- | ------------------------------------------------------- |
+| Title Slide     | neues Hauptthema im Deck                                |
+| Section header  | Beginn jeder Sektion                                    |
+| Main Point      | eine Aussage, Regel oder Verständnisfrage               |
+| Little What     | ein Satz, der den Begriff erklärt                       |
+| Why             | das Problem, das ein Feature löst                       |
+| How             | wie wir es nutzen                                       |
+| What            | Beispiele                                               |
+| Task            | Aufgabe beginnt, **letzte Folie der Sektion**           |
+| What If?        | Neugier auf Grenzfälle und Transfer                     |
+| Lessons Learned | Zusammenfassung eines Kapitels                          |
 
-5. **4-MAT-Check.** Für die bestätigten Folien kurz nachfragen, ob bei der
-   Aktualisierung das 4-MAT-Lernprinzip berücksichtigt wurde — also ob der
-   Inhalt die vier Phasen abdeckt:
-   - **Warum** (Motivation/Kontext, warum ist das relevant)
-   - **Was** (die eigentlichen Fakten/Konzepte)
-   - **Wie** (praktische Anwendung/Übung)
-   - **Was-wäre-wenn** (Transfer, Varianten, offene Fragen)
+### Layout-IDs
 
-   Das ist eine reflektierende Rückfrage an den Nutzer (z. B. per
-   `AskUserQuestion`, Ja/Nein/Teilweise) — kein automatischer Contentcheck,
-   da 4-MAT nicht aus dem reinen Folientext ableitbar ist.
+Lies die Layout-IDs immer aus der **Zielpräsentation**
+(`layouts(objectId,layoutProperties)`). Sie unterscheiden sich zwischen
+Präsentationen. [references/layouts.md](references/layouts.md) zeigt nur ein
+Beispiel.
 
-   Wenn du selbst erkennst dass kein 4-MAT vorliegt, empfehle nützliche Ergänzungen.
+### Mehrere Master und Reihenfolge
 
-6. **Kurzes Fazit.** Am Ende in 2–3 Sätzen zusammenfassen: welche Folien als
-   im Scope bestätigt wurden (mit Links), und das Ergebnis der
-   4-MAT-Rückfrage. Keine Änderungen an den Slides selbst vornehmen, sofern
-   nicht explizit verlangt.
+- Eine Präsentation kann mehrere Master haben. `createSlide` lehnt ein Layout ab
+  ("not present in the current master"), wenn an der Einfügestelle ein anderer
+  Master gilt. Füge dann mit `insertionIndex` hinter einer Folie ein, die den
+  gewünschten Master nutzt, statt ans Ende anzuhängen.
+- Die Schlussfolie bleibt am Ende, fremde Planungsfolien bleiben, wo sie sind.
+- Beim Umsortieren Zielreihenfolge festlegen und je Folie ein
+  `updateSlidesPosition` von vorne nach hinten senden. Danach die Reihenfolge
+  auslesen und vergleichen.
 
-7. **Umsetzung** Anspassen bestehende und/oder Erstellen neuer Slides
+### Code-Folien
 
-- Neue Slides sollen immer auf English sein.
-- Wähle für jede Slide das Layout passend zu ihrer didaktischen Funktion:
+- Code allein: [references/code-window.md](references/code-window.md)
+- Code mit Erklärung: [references/code-window-explanation.md](references/code-window-explanation.md)
+- Farben: [references/code-highlight-theme.md](references/code-highlight-theme.md)
+- Highlighting-Bereiche erzeugt
+  [scripts/highlight_code.py](scripts/highlight_code.py). Indizes nie von Hand
+  zählen.
 
-| Layout          | Wann verwenden                                                                               |
-| --------------- | -------------------------------------------------------------------------------------------- |
-| Title Slide     | Neues Hauptthema im Deck                                                                     |
-| Section header  | Unterthema zu einem Title Slide                                                              |
-| Main Point      | Wichtige Aussage/Regel (max. ein Satz)                                                       |
-| Little What     | Kurze Erklärung, ein Satz der das Thema zusammenfasst                                        |
-| Why             | Erklärt, warum wir dieses Feature brauchen                                                   |
-| How             | Zeigt, wie wir es nutzen                                                                     |
-| What            | Beispiele, wie wir es nutzen                                                                 |
-| Task            | Informiert, dass die Teilnehmenden jetzt eine Aufgabe bearbeiten (Titel wie im GitHub Issue) |
-| What If?        | Weckt Neugier auf kommende Fragen/Themen (Edgecases, Transfer)                               |
-| Lessons Learned | Fasst zusammen, was im Abschnitt gelernt wurde                                               |
+## Sichtprüfung
 
-Die Layout-IDs für `createSlide` stehen in
-[references/layouts.md](references/layouts.md) — dort nachschlagen statt IDs
-zu raten.
+Jede neue oder geänderte Folie als Vorschaubild ansehen. Achte auf umgebrochene
+Wörter in Formen, Überläufe, unpassende Zentrierung und Überdeckung. Korrigieren
+und erneut ansehen. Konntest du nicht alle prüfen, sage das.
 
-Für Code-Beispiele gilt stattdessen das eigene Layout "Code Window" (siehe
-Abschnitt weiter unten).
+## Werkzeuge
 
-Wenn du Aufzählungen nutzt, schau das du nicht mehr als 4 Punkte nutzt und jeder Punkt maximal 70 Zeichen hat. Sonst passt es nicht auf die Slide.
+Je nach eingerichtetem Google-Slides-MCP-Server heißen die Tools anders. Die
+Referenzdateien nutzen die Namen der linken Spalte.
 
-Achte bei Code-Beispielen darauf, dass diese mit dem in den Code-Slides vorhandenem Syntax-Highlighting ausgezeichnet sind.
-
-Die Titel der Slides sollen kurz und einzeilig sein.
-
-### Code-Window Layout
-
-Für Code-Beispiele gibt es ein eigenes Folienlayout "Code Window" mit
-fertiger Card-Hülle und Syntax-Highlighting-Konvention. Details, Bauablauf
-und Farbpalette stehen in
-
-- [references/code-slide.md](references/code-window.md) — vor dem Bauen einer
-  Code-Folie dort nachlesen statt Werte zu raten.
-
-### Code-Window-Explanation Layout
-
-Für Code-Beispiele, mit **zusätzlichen Erklärungen** gibt es das Folienlayout "Code Window" mit
-fertiger Card-Hülle und Syntax-Highlighting-Konvention.
-Rechts daneben ist eine Card die mit zusätzlichen Informationen gefüllt werden kann.
-
-- [references/code-slide-explanation.md](references/code-window-explanation.md.md) vor dem Bauen einer Code-Folie dort nachlesen statt Werte zu raten.
-
-Nutze dieses Layout, wenn neben dem puren Code weitere Erklärungen erforderlich sind
-
-## Massen-Migration von Folien (z. B. Layout-Wechsel für viele Folien)
-
-Bei Ersetzung vieler Folien NICHT die `insertionIndex` von `createSlide`
-vorab pro Folie berechnen — jeder Create/Delete verschiebt nachfolgende
-Indizes, sie veralten über mehrere Batches hinweg (führte hier dazu, dass 28
-neue Folien alle am Anfang statt an Originalposition landeten).
-
-Stattdessen: Original-Reihenfolge vorab sichern
-(`get_presentation(fields: "slides(objectId,slideProperties(layoutObjectId))")`
-ins Scratchpad), neue Folien ohne Rücksicht auf Position bauen (ans Ende
-anhängen reicht), danach per Skript Ist- vs. Soll-Reihenfolge vergleichen und
-die Differenz als `updateSlidesPosition`-Requests in einem `batchUpdate`
-anwenden. Abschließend per `get_presentation(fields: "slides.objectId")`
-verifizieren.
-
-## Hinweise
-
-- `get_page(presentationId, pageObjectId)` liefert Detaildaten zu genau
-  einer Folie, falls der Summary-Auszug für die Einschätzung nicht reicht.
-- Die Slide-IDs aus `summarize_presentation` sind identisch mit den
-  `pageObjectId`-Werten für `get_page` und mit dem `id.<slideId>`-Teil im
-  Deep-Link.
-- Dieser Skill ändert nichts an den Präsentationen — er ist reine
-  Review-/Absicherungs-Hilfe vor einer manuellen oder separat beauftragten
-  Aktualisierung.
-- Die Sprache der Slides ist Englisch. Bei allen inhaltlichen Vorschlägen,
-  Formulierungshilfen oder Textänderungen für die Slides selbst ist Englisch
-  beizubehalten — nur die Kommunikation mit dem Nutzer in diesem Skill läuft
-  auf Deutsch.
+| matteoantoci/google-slides-mcp | claude.ai Google Slides |
+|--------------------------------|-------------------------|
+| `get_presentation`             | `read_presentation`     |
+| `summarize_presentation`       | `read_presentation` mit Feldmaske auf den Folientext |
+| `get_page`                     | `read_slide_page`       |
+| (je nach Version)              | `read_slide_page_thumbnail` |
+| `batchUpdate`                  | `update_presentation`   |

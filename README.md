@@ -59,7 +59,7 @@ Details und Konventionen zum Anlegen: [docs/lessons.md](./docs/lessons.md) bzw. 
 
 Slides liegen in Google Slides und sind über mehrere Präsentationen verteilt (`google_slide_id` in der
 jeweiligen `lesson.yml`). Vor Änderungen die Skill-Anleitung unter
-[.claude/skills/google-slides-workshop-teacher](./.claude/skills/google-slides-workshop-teacher/SKILL.md)
+[.claude/skills/slide-creator](./.claude/skills/slide-creator/SKILL.md)
 lesen. Der Skill greift ausschließlich über den Google Slides MCP-Server zu – die einmalige Einrichtung
 steht oben unter [Einrichtung (einmalig)](#einrichtung-einmalig).
 

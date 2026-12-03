@@ -46,7 +46,7 @@ get_presentation(presentationId, fields: "layouts(objectId,layoutProperties)")
 
    ```python
    import sys
-   sys.path.insert(0, "<Pfad zu>/.claude/skills/google-slides-workshop-teacher/scripts")
+   sys.path.insert(0, "<Pfad zu>/.claude/skills/slide-creator/scripts")
    from highlight_code import highlight
 
    text, ranges = highlight(code, known_types=["BooksClient"])
