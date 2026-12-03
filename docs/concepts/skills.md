@@ -1,36 +1,63 @@
-# Didaktisches Konzept: Skills
+# Didaktisches Konzept: Prompt Engineering mit Skills
 
 Status: Entwurf zur Abstimmung. Stand: 2026-12-03.
 
 ## 1. Zielgruppe und Lernziele
 
-Angular-Entwickler:innen, die Prompts und Instructions kennen und KI im Alltag nutzbar machen wollen.
+Angular-Entwickler:innen, die KI im Alltag nutzbar machen wollen. Viele kennen Prompts und Instructions. Das Tool ist frei: Claude Code, Cursor, Copilot oder OpenCode.
 
 Am Ende können die Teilnehmenden:
 
 1. einen fertigen Skill installieren, gezielt aufrufen und seine Wirkung am Code prüfen,
-2. Aufbau, Aktivierung und Progressive Disclosure erklären,
-3. entscheiden, was in AGENTS.md/Rules gehört und was in einen Skill,
-4. einen eigenen Skill schreiben, testen und im Team teilen.
+2. Prompt-Techniken und Anweisungsmuster in einem Skill erkennen und selbst anwenden,
+3. entscheiden, was in den Prompt, in AGENTS.md oder in einen Skill gehört,
+4. erklären, warum der Kontext das Ergebnis bestimmt, samt Aktivierung und Progressive Disclosure,
+5. einen eigenen Skill schreiben, testen und im Team teilen.
 
-Voraussetzung aus früheren Blöcken: Prompt Engineering, Instructions, Context Engineering (Context Window, Tokens).
+Der Block ist der **Einstieg**: Er setzt kein Wissen über Context Engineering voraus, sondern motiviert es.
 
-## 2. Dramaturgie (ca. 2 Stunden, Vorschlag)
+## 2. Dramaturgie (ca. 4,5 Stunden plus Pausen)
 
-Erst erleben, dann verstehen, dann selbst bauen. Jeder Abschnitt folgt 4-MAT.
+Grundsatz: Wir bauen Fähigkeiten auf und lassen Zeit zum Anwenden und Auswerten. Die Zeiten sind Richtwerte.
 
-| # | Abschnitt | Form | Min |
-|---|-----------|------|-----|
-| 0 | Anknüpfen: "Was schreibt ihr immer wieder in den Prompt?" | Gespräch | 5 |
-| 1 | Das Angular-Team liefert Skills | 3 Slides | 10 |
-| 2 | **Task 1:** Gleicher Prompt, mit und ohne Skill | Übung + Auswertung | 30 |
-| 3 | Blick in den Skill: Ordner, `SKILL.md`, Referenzen | Slides + Live | 10 |
-| 4 | Der Standard: Herkunft, Spezifikation, Tool-Support | Slides | 10 |
-| 5 | Aktivierung, Progressive Disclosure, Context Window | Slides + **Task 2** | 20 |
-| 6 | Skills im Team, Abgrenzung zu AGENTS.md | Slides + Diskussion | 10 |
-| 7 | **Task 3 + 4:** Eigenen Skill bauen und Trigger testen | Übung | 25 |
+Roter Faden: Das Ergebnis wird besser. Warum? Weil ein gut gebauter Text im Kontext liegt. Wie ist er gebaut, wo legt man ihn ab, und was ist Kontext?
+
+Prompt Engineering hat hier drei Orte, an denen dieselben Techniken wirken:
+
+| Ablage | Wann im Kontext | Wofür |
+|--------|-----------------|-------|
+| Prompt | einmalig | der konkrete Auftrag |
+| AGENTS.md | immer | allgemeine Regeln |
+| Skill | bei Bedarf | Aufgaben und Abläufe |
+
+Brücke zum nächsten Thema: Formulieren ist Prompt Engineering, die Frage, wann etwas geladen wird, ist Context Engineering.
+
+| # | Abschnitt | Leitfrage | Form | Min |
+|---|-----------|-----------|------|-----|
+| 0 | Ankommen: AGENTS.md (CLAUDE.md als Anthropic-Variante) | Was gebt ihr der KI heute mit? | Gespräch | 10 |
+| 1 | Das Angular-Team liefert Skills | Was gibt es schon? | 2 Slides | 10 |
+| 2 | **Task 1:** Gleicher Prompt, mit und ohne Skill | Merkt man einen Unterschied? | Übung + Auswertung | 45 |
+| 3 | **Task 2:** Technik-Safari | Was hat da gewirkt? | Übung in Paaren | 30 |
+| 4 | Prompt-Techniken benennen und ergänzen | Wie heißt das, und was fehlt? | Slides + Diskussion | 30 |
+| 5 | Prompt, AGENTS.md oder Skill | Wo lege ich es ab? | Slides | 15 |
+| 6 | Kontext und Context Window (Grundlagen) | Wo landet dieser Text? | Slides | 20 |
+| 7 | Aktivierung, Progressive Disclosure, Kontext auslagern | Warum läuft das Window nicht voll? | Slides mit Abbildungen + Demo | 30 |
+| 8 | Der Standard und Skills im Team | Wie teilen wir das? | Slides + Diskussion | 15 |
+| 9 | **Task 3:** Eigenen Skill schreiben und testen | Wie mache ich das selbst? | Übung | 45 |
+| 10 | Skills vorstellen | Was haben die anderen gebaut? | Präsentation | 20 |
+
+Bei fünf Vormittagen reicht der Block in den zweiten. Guter Schnitt: nach Abschnitt 5.
+
+Danach vertieft der Block Context Engineering, was Abschnitt 6 nur anreißt.
 
 ## 3. Inhalte je Abschnitt
+
+### AGENTS.md als gemeinsame Basis
+
+- Alle Beispiele nutzen `AGENTS.md`.
+- Claude Code liest `AGENTS.md` ab v2.1.277, standardmäßig aber nur, wenn weder im Arbeitsverzeichnis noch darüber eine `CLAUDE.md` liegt ([Doku](https://code.claude.com/docs/en/memory)).
+- Gibt es beides, bindet `CLAUDE.md` die Datei mit `@AGENTS.md` ein.
+- OpenCode liest `AGENTS.md` und ersatzweise `CLAUDE.md`.
 
 ### Das Angular-Team liefert Skills
 
@@ -39,6 +66,14 @@ Erst erleben, dann verstehen, dann selbst bauen. Jeder Abschnitt folgt 4-MAT.
 - Installation: `npx skills add https://github.com/angular/skills`
 - Gepflegt in `angular/angular`, gespiegelt nach `angular/skills`.
 - Quellen: <https://angular.dev/ai/agent-skills>, <https://github.com/angular/skills>
+
+### Prompt-Techniken
+
+Details und Fundstellen: [skills-prompt-techniques.md](./skills-prompt-techniques.md).
+
+- Im Angular Skill sichtbar: Instruction, Few-Shot (im weiten Sinn), vereinzelt Role.
+- Dort nicht oder kaum: Chain-of-Thought, Iterative. Sie werden als Techniken für den Prompt im Gespräch ergänzt.
+- Zusätzliche Muster: Entscheidungsregel, erst prüfen dann handeln, negative Regel mit Begründung, Fallback, Selbstprüfung, Verweis statt Inhalt.
 
 ### Der Standard
 
@@ -52,7 +87,7 @@ Erst erleben, dann verstehen, dann selbst bauen. Jeder Abschnitt folgt 4-MAT.
 ### Aktivierung
 
 - Automatisch: Das Modell entscheidet anhand der `description`.
-- Explizit: `/skill-name`.
+- Explizit, je nach Tool: `/skill-name` (Claude Code, VS Code Copilot), `@skill-id` (OpenCode), Cursor vor dem Kurs prüfen.
 - Steuerung (Claude Code, VS Code; nicht Teil der Basisspezifikation): `disable-model-invocation`, `user-invocable`.
 - Automatisch heißt nicht zuverlässig. In einem [Vercel-Eval](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals) (Next.js 16, Januar 2026) wurde der Skill in 56 % der Fälle nie aufgerufen. Pass-Rate: ohne Doku 53 %, Skill 53 %, Skill mit Hinweis in AGENTS.md 79 %, Doku-Index in AGENTS.md 100 %.
 
@@ -73,12 +108,33 @@ Kernaussagen:
 - Ein aktivierter Skill bleibt in der Konversation.
 - Claude Code: Das Budget für die Skill-Liste ist 1 % des Context Windows. Nach einer Compaction bleiben je Skill die ersten 5.000 Tokens, zusammen höchstens 25.000 ([Doku](https://code.claude.com/docs/en/skills), vor dem Bau der Slide nachprüfen).
 
+### Skill-Röntgen und Kontext auslagern (Slides)
+
+Gezeigt statt als Aufgabe, weil Anzeige und Verhalten je Agent verschieden sind.
+
+Abbildungen und Screenshots:
+
+1. Schaubild: die drei Stufen und was jeweils im Context Window landet.
+2. Screenshot: Kontext-Belegung vor und nach der Aktivierung (z. B. `/context` in Claude Code).
+3. Screenshot: welche Referenzdateien der Agent gelesen hat.
+4. Demo: derselbe Auftrag ohne expliziten Aufruf. Greift der Skill von selbst?
+
+Kontext auslagern:
+
+| Technik | Was im Hauptkontext landet |
+|---------|----------------------------|
+| `references/` | nur die gelesenen Dateien |
+| `scripts/` | nur die Ausgabe, nicht der Code (solange der Agent das Skript nicht liest) |
+| Subagent, z. B. `context: fork` | nur das Ergebnis; toolabhängig |
+
+Je Screenshot dazuschreiben, aus welchem Tool er stammt.
+
 ### Skills im Team
 
 - Versioniert und reviewbar im Repo, wie Code.
 - `skills-lock.json` hält Quelle und Commit fremder Skills fest.
 - Fremde Skills vor der Nutzung lesen: Sie enthalten Anweisungen und ggf. Skripte.
-- Ablageorte unterscheiden sich: Claude Code dokumentiert `.claude/skills/`, nicht `.agents/skills/`. Cursor nutzt `.cursor/skills/`.
+- Ablageorte unterscheiden sich: Claude Code dokumentiert `.claude/skills/`, nicht `.agents/skills/`. OpenCode liest beide. Für Cursor und Copilot die Pfade vor dem Kurs prüfen.
 
 | Gehört in AGENTS.md / Rules | Gehört in einen Skill |
 |-----------------------------|-----------------------|
@@ -87,11 +143,11 @@ Kernaussagen:
 
 ## 4. Tasks
 
-### Task 1: Gleicher Prompt, mit und ohne Skill (30 min)
+### Task 1: Gleicher Prompt, mit und ohne Skill (45 min)
 
-1. Starter ohne Skills, ohne AGENTS.md, ohne Angular-MCP.
+1. Starter ohne Skills, ohne AGENTS.md, ohne MCP. Auch persönliche, globale Skills und Regeln deaktivieren.
 2. Neue Session, vorgegebenen Prompt ausführen, Ergebnis committen.
-3. Zurück auf den Startstand, Skill installieren, neue Session, **gleicher Prompt mit `/angular-developer`**.
+3. Zurück auf den Startstand, Skill installieren, neue Session, **gleicher Prompt mit explizitem Aufruf des Skills** (Syntax je Tool).
 4. Beide Diffs mit einer Scorecard vergleichen.
 
 Prompt-Idee: "Baue ein Formular zum Anlegen eines Buchs. Lade die Verlage vom Server. Zeige Validierungsfehler an."
@@ -100,38 +156,81 @@ Scorecard: Build grün? Signal Forms? `httpResource` statt manuellem `subscribe`
 
 Trainer-Hinweise:
 
-- Ergebnisse streuen. In Paaren arbeiten und im Plenum sammeln.
-- Der Unterschied kann bei starken Modellen klein sein. Prompt vor jedem Kurs mehrfach testen und ein Vergleichsergebnis als Reserve bereithalten.
-- "Der Skill brachte wenig" ist ein gültiges Ergebnis und leitet zu Evals über.
+- Ergebnisse streuen, auch wegen unterschiedlicher Tools und Modelle. In Paaren arbeiten und im Plenum sammeln.
+- Verglichen wird je Person mit und ohne Skill, nicht Tool gegen Tool.
+- Der Unterschied kann klein sein. Vorher mehrfach testen und ein Vergleichsergebnis als Reserve bereithalten.
+- Alle notieren, was sie am Ergebnis noch korrigieren würden. Das ist Material für Task 3.
 
-### Task 2: Skill-Röntgen (10 min)
+### Task 2: Technik-Safari (30 min)
 
-- Welche Dateien hat der Agent gelesen? Wie viel Kontext ist belegt?
-- Gleicher Auftrag ohne `/`: Wird der Skill von selbst aktiviert?
+In Paaren den in Task 1 installierten Skill untersuchen. Nur drei Dateien: `SKILL.md`, Ausschnitte aus `references/signal-forms.md`, `references/migrations.md`.
 
-### Task 3: Von der Instruction zum Skill (15 min)
+Ergebnis ist eine Tabelle: Technik oder Muster, Zitat, vermuteter Zweck. Eigene Namen sind erlaubt, die Begriffe kommen in der Auswertung.
 
-Die Refactoring-Instructions aus dem Prompt-Engineering-Block in einen Skill umbauen: kurze `SKILL.md`, Details nach `references/`.
+Auswertungsfragen:
 
-### Task 4: Trigger testen (10 min)
+1. Welche bekannte Technik fehlt? Warum wohl?
+2. Welches Muster würdet ihr in eure AGENTS.md übernehmen?
+3. Bonus: Wo widerspricht sich der Skill?
 
-Drei Prompts, die den Skill auslösen sollen, und drei, die ihn nicht auslösen dürfen. `description` nachschärfen.
+Trainer-Hinweis: Der Ablageort des Skills hängt vom Tool ab. Vor dem Start zeigen, wo er liegt.
 
-Bonus: Skill mit Skript, das die Konventionen prüft (Validation Loop).
+### Task 3: Schreib deinen eigenen Skill (45 min)
+
+Einzeln oder in Paaren. Eigene Ideen sind ausdrücklich erwünscht: "Was erklärst du der KI immer wieder? Was nervt dich im Alltag?"
+
+Vorschläge, falls die Idee fehlt:
+
+| Skill | Was er tut |
+|-------|------------|
+| Meine Korrekturen | setzt um, was nach Task 1 noch zu korrigieren war |
+| Component Review | prüft eine Component gegen die Team-Konventionen |
+| Commit & PR | schreibt Conventional Commit und PR-Beschreibung aus dem Diff |
+| Test-Schreiber | erzeugt Tests nach dem Muster des Projekts |
+| Signal-Forms-Migration | stellt ein bestehendes Formular um |
+| Requirements-Interview | fragt nach, bis eine User Story mit Akzeptanzkriterien steht |
+| Nx-Library | legt eine Library nach den Architekturregeln an |
+
+Schritte:
+
+1. Idee wählen und in einem Satz beschreiben, wann der Skill greifen soll.
+2. Kurze `SKILL.md` schreiben, Details nach `references/`. Mindestens zwei Muster aus der Safari bewusst einsetzen.
+3. Wie in Task 1 vergleichen: derselbe Auftrag ohne und mit eigenem Skill. Vorher festlegen, woran du "besser" erkennst. Danach nachschärfen und erneut prüfen.
+4. Trigger testen: drei Prompts, die den Skill auslösen sollen, und drei, die ihn nicht auslösen dürfen.
+
+Bonus: Skill mit Skript, das das Ergebnis prüft (Validation Loop).
+
+### Abschluss: Skills vorstellen (20 min)
+
+Je Person oder Paar etwa 2 Minuten, freiwillig bei großen Gruppen:
+
+- Welches Problem löst der Skill?
+- Kurze Demo oder Blick in die `SKILL.md`
+- Welche Technik habt ihr eingesetzt, und woran habt ihr gemerkt, dass sie hilft?
+- Was hat nicht auf Anhieb funktioniert?
 
 ## 5. Wiederverwendung aus `ki-software-engineer-slides`
 
-Quelle: `lessons/07-agents-skills`.
+Quellen: `lessons/07-agents-skills` und `lessons/04-prompt-engineering`.
 
 | Material | Entscheidung |
 |----------|--------------|
+| Prompt-Techniken, 4-Schritte-Prozess, Best Practices (`04`) | übernehmen, Vue-Beispiele auf Angular umstellen |
+| Tasks aus `04` | prüfen: setzen Cursor und ein vorhandenes Projekt voraus |
 | Why, "What is a Skill?", Shape, Dateistruktur | übernehmen, Beispiel auf Angular umstellen |
 | Progressive loading | übernehmen und korrigieren: "no context penalty" und "unlimited" sind zu absolut |
 | Authoring Best Practices, Patterns, Extract-Run-Refine | übernehmen |
 | Before/After, Link zu skills.sh | übernehmen, Sicherheitshinweis ergänzen |
 | `.cursor/skills`-Pfade | je nach Kurs-Tool anpassen |
-| Rules, AGENTS.md (`rule-files.md`) | in den Instructions-Block, hier nur die Abgrenzung |
-| Task "Migrate to a Skill" | Basis für Task 3 |
-| 6 Tasks zu Requirements und Red-Green-Refactor | in den Block "Agentic Workflows" verschieben |
+| Rules, AGENTS.md (`rule-files.md`) | Einstieg und Abgrenzung; Aussage "Claude: no native support" korrigieren |
+| Task "Migrate to a Skill" | später nutzen, setzt vorhandene Instructions voraus |
+| 6 Tasks zu Requirements und Red-Green-Refactor | in den Block "Agentic Workflows" verschieben; Requirements-Interview dient als Ideenvorschlag in Task 3 |
 
-Neu zu erstellen: Angular Skills, Task 1 und 2, Herkunft des Standards, Aktivierung, Context Window, Skills im Team.
+Neu zu erstellen: Angular Skills, Task 1 bis 3, Muster im Skill, Ablageorte, Herkunft des Standards, Aktivierung, Context Window, Skills im Team. Neue Folien entstehen in Google Slides auf Englisch (`/slide-creator`).
+
+## 6. Vorbereitung (Kurs nächste Woche)
+
+1. Übungsprojekt anlegen: Angular 22 mit Nx (`@nx/angular` 24.1.0 erlaubt Angular < 23). Beim Anlegen keine AI-Agent-Konfiguration erzeugen. Dazu ein kleines Backend oder Mock für die Verlage.
+2. Probelauf Task 1 und 2 mit mindestens zwei Tools. Davon hängen Prompt und Scorecard ab.
+3. Lesson und Tasks unter `lessons/` anlegen (Englisch und Deutsch).
+4. Google Slides erstellen. Dafür braucht die `lesson.yml` eine `google_slide_id`.
