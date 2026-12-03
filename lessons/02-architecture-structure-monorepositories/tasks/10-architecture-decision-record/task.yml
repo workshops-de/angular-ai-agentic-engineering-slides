@@ -1,0 +1,12 @@
+title: Architecture Decision Record
+position: 10
+category: Architecture
+preparation: false
+estimated_time_in_minutes: 10
+always_unlocked: false
+git_tag_completed: solution--architecture-adr
+
+# German translations: *.de.md next to each file, title below
+translations:
+  de:
+    title: 'Architecture Decision Record'

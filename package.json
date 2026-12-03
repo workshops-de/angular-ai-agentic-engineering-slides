@@ -1,0 +1,25 @@
+{
+  "name": "angular-ai-agentic-engineering-workshop-slides",
+  "version": "1.10.0",
+  "private": true,
+  "type": "module",
+  "description": "Tooling für das Angular-Workshop-Lessons-Repo (Commit-Guard via Husky + commitlint).",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/workshops-de/angular-ai-agentic-engineering-slides.git"
+  },
+  "scripts": {
+    "release": "semantic-release",
+    "prepare": "husky",
+    "commitlint": "commitlint --edit"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.2.2",
+    "@commitlint/config-conventional": "^21.2.2",
+    "@commitlint/types": "^21.2.0",
+    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/git": "^11.0.1",
+    "husky": "^9.1.7",
+    "semantic-release": "^25.0.9"
+  }
+}
