@@ -12,11 +12,11 @@ Am Ende können die Teilnehmenden:
 2. Prompt-Techniken und Anweisungsmuster in einem Skill erkennen und selbst anwenden,
 3. entscheiden, was in den Prompt, in AGENTS.md oder in einen Skill gehört,
 4. erklären, warum der Kontext das Ergebnis bestimmt, samt Aktivierung und Progressive Disclosure,
-5. einen eigenen Skill schreiben, testen und im Team teilen.
+5. einen eigenen Skill schreiben, testen und vorstellen.
 
 Der Block ist der **Einstieg**: Er setzt kein Wissen über Context Engineering voraus, sondern motiviert es.
 
-## 2. Dramaturgie (ca. 4,5 Stunden plus Pausen)
+## 2. Dramaturgie (ca. 4 Stunden 45 plus Pausen)
 
 Grundsatz: Wir bauen Fähigkeiten auf und lassen Zeit zum Anwenden und Auswerten. Die Zeiten sind Richtwerte.
 
@@ -35,20 +35,20 @@ Brücke zum nächsten Thema: Formulieren ist Prompt Engineering, die Frage, wann
 | # | Abschnitt | Leitfrage | Form | Min |
 |---|-----------|-----------|------|-----|
 | 0 | Ankommen: AGENTS.md (CLAUDE.md als Anthropic-Variante) | Was gebt ihr der KI heute mit? | Gespräch | 10 |
-| 1 | Das Angular-Team liefert Skills | Was gibt es schon? | 2 Slides | 10 |
+| 1 | Das Angular-Team liefert Skills, Briefing zu Task 1 | Was gibt es schon, woran erkenne ich "besser"? | Slides | 20 |
 | 2 | **Task 1:** Gleicher Prompt, mit und ohne Skill | Merkt man einen Unterschied? | Übung + Auswertung | 45 |
 | 3 | **Task 2:** Technik-Safari | Was hat da gewirkt? | Übung in Paaren | 30 |
 | 4 | Prompt-Techniken benennen und ergänzen | Wie heißt das, und was fehlt? | Slides + Diskussion | 30 |
-| 5 | Prompt, AGENTS.md oder Skill | Wo lege ich es ab? | Slides | 15 |
+| 5 | Prompt, AGENTS.md oder Skill | Wohin gehört das? | Aktivierungs-Slide in der Gruppe + Slides | 20 |
 | 6 | Kontext und Context Window (Grundlagen) | Wo landet dieser Text? | Slides | 20 |
 | 7 | Aktivierung, Progressive Disclosure, Kontext auslagern | Warum läuft das Window nicht voll? | Slides mit Abbildungen + Demo | 30 |
-| 8 | Der Standard und Skills im Team | Wie teilen wir das? | Slides + Diskussion | 15 |
+| 8 | Aufbau eines Skills, Standard, Skills im Team | Wie teilen wir das? | Slides + Diskussion | 15 |
 | 9 | **Task 3:** Eigenen Skill schreiben und testen | Wie mache ich das selbst? | Übung | 45 |
 | 10 | Skills vorstellen | Was haben die anderen gebaut? | Präsentation | 20 |
 
-Bei fünf Vormittagen reicht der Block in den zweiten. Guter Schnitt: nach Abschnitt 5.
+Bei fünf Vormittagen reicht der Block in den zweiten. Schnitt nach Abschnitt 7.
 
-Danach vertieft der Block Context Engineering, was Abschnitt 6 nur anreißt.
+Abschnitt 6 erklärt nur, was man für Progressive Disclosure braucht: Was liegt im Context Window, und warum ist es begrenzt? Alles Weitere gehört in den folgenden Block Context Engineering.
 
 ## 3. Inhalte je Abschnitt
 
@@ -72,8 +72,24 @@ Danach vertieft der Block Context Engineering, was Abschnitt 6 nur anreißt.
 Details und Fundstellen: [skills-prompt-techniques.md](./skills-prompt-techniques.md).
 
 - Im Angular Skill sichtbar: Instruction, Few-Shot (im weiten Sinn), vereinzelt Role.
-- Dort nicht oder kaum: Chain-of-Thought, Iterative. Sie werden als Techniken für den Prompt im Gespräch ergänzt.
+- Dort nicht oder kaum: Chain-of-Thought, Iterative. Sie werden auf Slides als Techniken für den Prompt im Gespräch ergänzt, ohne eigene Übung.
 - Zusätzliche Muster: Entscheidungsregel, erst prüfen dann handeln, negative Regel mit Begründung, Fallback, Selbstprüfung, Verweis statt Inhalt.
+
+### Wohin gehört das? (Aktivierungs-Slide)
+
+Die Gruppe ordnet gemeinsam zu: Prompt, AGENTS.md oder Skill. Erst abstimmen, dann auflösen.
+
+| Aussage | Auflösung | Warum |
+|---------|-----------|-------|
+| "We use pnpm, not npm." | AGENTS.md | gilt immer |
+| "Move the button on the detail page to the right." | Prompt | einmaliger Auftrag |
+| "This is how we create a new Nx library." | Skill | Ablauf, nur bei Bedarf |
+| "No `any` types." | AGENTS.md, besser zusätzlich Lint-Regel | gilt immer und ist prüfbar |
+| "This is how we migrate a form to Signal Forms." | Skill | wiederkehrende, abgegrenzte Aufgabe |
+
+Abschlussfrage: "Was erklärt ihr der KI immer wieder?" Die Antworten sind Ideen für Task 3.
+
+Merksatz: AGENTS.md gilt bei jeder Aufgabe und bleibt kurz (Konventionen, Befehle). Ein Skill gilt bei bestimmten Aufgaben und trägt Ablauf, Beispiele, Referenzen, Skripte.
 
 ### Der Standard
 
@@ -84,6 +100,14 @@ Details und Fundstellen: [skills-prompt-techniques.md](./skills-prompt-technique
 - Optional: `license`, `compatibility`, `metadata`, `allowed-tools` (experimentell).
 - Ordner: `scripts/`, `references/`, `assets/`.
 
+### Aufbau eines Skills (Pflicht vor Task 3)
+
+- Ordner mit `SKILL.md`: Frontmatter (`name`, `description`) und Anweisungen.
+- `references/`, `scripts/`, `assets/`: wann man was nutzt.
+- Ablageort je Tool.
+- Eine gute und eine schlechte `description` im Vergleich.
+- Material: "Shape of SKILL.md" und "Skill file structure" aus den Slidev-Slides. Dort ergänzen: Regeln für `name` und `description`, Ablageorte außer `.cursor/skills`.
+
 ### Aktivierung
 
 - Automatisch: Das Modell entscheidet anhand der `description`.
@@ -91,7 +115,7 @@ Details und Fundstellen: [skills-prompt-techniques.md](./skills-prompt-technique
 - Steuerung (Claude Code, VS Code; nicht Teil der Basisspezifikation): `disable-model-invocation`, `user-invocable`.
 - Automatisch heißt nicht zuverlässig. In einem [Vercel-Eval](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals) (Next.js 16, Januar 2026) wurde der Skill in 56 % der Fälle nie aufgerufen. Pass-Rate: ohne Doku 53 %, Skill 53 %, Skill mit Hinweis in AGENTS.md 79 %, Doku-Index in AGENTS.md 100 %.
 
-### Progressive Disclosure und Context Window
+### Progressive Disclosure, Context Window und Kontext auslagern
 
 Am installierten `angular-developer` gemessen (Schätzung: 4 Zeichen je Token):
 
@@ -108,13 +132,11 @@ Kernaussagen:
 - Ein aktivierter Skill bleibt in der Konversation.
 - Claude Code: Das Budget für die Skill-Liste ist 1 % des Context Windows. Nach einer Compaction bleiben je Skill die ersten 5.000 Tokens, zusammen höchstens 25.000 ([Doku](https://code.claude.com/docs/en/skills), vor dem Bau der Slide nachprüfen).
 
-### Skill-Röntgen und Kontext auslagern (Slides)
-
 Gezeigt statt als Aufgabe, weil Anzeige und Verhalten je Agent verschieden sind.
 
 Abbildungen und Screenshots:
 
-1. Schaubild: die drei Stufen und was jeweils im Context Window landet.
+1. Schaubild zur Tabelle oben: was jeweils im Context Window landet.
 2. Screenshot: Kontext-Belegung vor und nach der Aktivierung (z. B. `/context` in Claude Code).
 3. Screenshot: welche Referenzdateien der Agent gelesen hat.
 4. Demo: derselbe Auftrag ohne expliziten Aufruf. Greift der Skill von selbst?
@@ -136,30 +158,50 @@ Je Screenshot dazuschreiben, aus welchem Tool er stammt.
 - Fremde Skills vor der Nutzung lesen: Sie enthalten Anweisungen und ggf. Skripte.
 - Ablageorte unterscheiden sich: Claude Code dokumentiert `.claude/skills/`, nicht `.agents/skills/`. OpenCode liest beide. Für Cursor und Copilot die Pfade vor dem Kurs prüfen.
 
-| Gehört in AGENTS.md / Rules | Gehört in einen Skill |
-|-----------------------------|-----------------------|
-| gilt bei jeder Aufgabe | gilt nur bei bestimmten Aufgaben |
-| kurz: Konventionen, Befehle | Ablauf, Beispiele, Referenzen, Skripte |
-
 ## 4. Tasks
 
 ### Task 1: Gleicher Prompt, mit und ohne Skill (45 min)
 
-1. Starter ohne Skills, ohne AGENTS.md, ohne MCP. Auch persönliche, globale Skills und Regeln deaktivieren.
-2. Neue Session, vorgegebenen Prompt ausführen, Ergebnis committen.
-3. Zurück auf den Startstand, Skill installieren, neue Session, **gleicher Prompt mit explizitem Aufruf des Skills** (Syntax je Tool).
-4. Beide Diffs mit einer Scorecard vergleichen.
+**Vorher theoretisch klar (Briefing in Abschnitt 1):**
 
-Prompt-Idee: "Baue ein Formular zum Anlegen eines Buchs. Lade die Verlage vom Server. Zeige Validierungsfehler an."
+- Skill installieren und im eigenen Tool explizit aufrufen
+- Signal Forms: Formularmodell als Signal
+- `httpResource`: Daten lesen als Signal
+- Angular Aria Combobox: Autocomplete mit Tastaturbedienung
 
-Scorecard: Build grün? Signal Forms? `httpResource` statt manuellem `subscribe`? `inject()` und Signals? Fehlermeldungen barrierefrei? Tests vorhanden?
+Wie der Skill intern funktioniert, bleibt bewusst offen.
+
+**Aufgabe:** "Neues Buch anlegen"
+
+> Baue ein Formular zum Anlegen eines Buchs. Den Verlag wählt man über ein Autocomplete, die Verlage kommen vom Server. Zeige Validierungsfehler an.
+
+**Ablauf:**
+
+1. Vom Startstand zwei Branches anlegen: `without-skill` und `with-skill`.
+2. Auf `without-skill`: **neue Session**, Prompt ausführen, committen.
+3. Auf `with-skill`: Skill installieren, **neue Session**, gleicher Prompt mit explizitem Aufruf des Skills.
+4. Beide Ergebnisse mit der Scorecard vergleichen und die App ausprobieren.
+
+Alternative ohne Branches: Änderungen samt neuer Dateien verwerfen. Auch dann **neue Session** starten.
+
+**Scorecard** (jeder Punkt steht so im Skill):
+
+| Prüfung | Ohne | Mit |
+|---------|------|-----|
+| `ng build` läuft ohne Fehler | | |
+| Formular nutzt Signal Forms | | |
+| Kein `null` im Formularmodell | | |
+| Kein `[disabled]`, `min`, `max` an Feldern mit `[formField]` | | |
+| Verlage werden mit `httpResource` gelesen | | |
+| `value()` ist mit `hasValue()` abgesichert | | |
+| Autocomplete nutzt `ngCombobox` | | |
+| Autocomplete ist nur mit der Tastatur bedienbar | | |
 
 Trainer-Hinweise:
 
 - Ergebnisse streuen, auch wegen unterschiedlicher Tools und Modelle. In Paaren arbeiten und im Plenum sammeln.
 - Verglichen wird je Person mit und ohne Skill, nicht Tool gegen Tool.
-- Der Unterschied kann klein sein. Vorher mehrfach testen und ein Vergleichsergebnis als Reserve bereithalten.
-- Alle notieren, was sie am Ergebnis noch korrigieren würden. Das ist Material für Task 3.
+- Das Übungsrepository enthält **kein KI-Setup**. Auch persönliche, globale Skills, Regeln und MCP-Server deaktivieren lassen.
 
 ### Task 2: Technik-Safari (30 min)
 
@@ -183,7 +225,7 @@ Vorschläge, falls die Idee fehlt:
 
 | Skill | Was er tut |
 |-------|------------|
-| Meine Korrekturen | setzt um, was nach Task 1 noch zu korrigieren war |
+| Meine Korrekturen | setzt um, was ihr am Ergebnis von Task 1 noch ändern würdet (der Branch `with-skill` zeigt es) |
 | Component Review | prüft eine Component gegen die Team-Konventionen |
 | Commit & PR | schreibt Conventional Commit und PR-Beschreibung aus dem Diff |
 | Test-Schreiber | erzeugt Tests nach dem Muster des Projekts |
@@ -202,7 +244,7 @@ Bonus: Skill mit Skript, das das Ergebnis prüft (Validation Loop).
 
 ### Abschluss: Skills vorstellen (20 min)
 
-Je Person oder Paar etwa 2 Minuten, freiwillig bei großen Gruppen:
+Per Screensharing, je Person oder Paar etwa 2 Minuten, freiwillig bei großen Gruppen:
 
 - Welches Problem löst der Skill?
 - Kurze Demo oder Blick in die `SKILL.md`
@@ -219,7 +261,7 @@ Quellen: `lessons/07-agents-skills` und `lessons/04-prompt-engineering`.
 | Tasks aus `04` | prüfen: setzen Cursor und ein vorhandenes Projekt voraus |
 | Why, "What is a Skill?", Shape, Dateistruktur | übernehmen, Beispiel auf Angular umstellen |
 | Progressive loading | übernehmen und korrigieren: "no context penalty" und "unlimited" sind zu absolut |
-| Authoring Best Practices, Patterns, Extract-Run-Refine | übernehmen |
+| Authoring Best Practices, Patterns, Extract-Run-Refine | übernehmen; Patterns und Best Practices nur als Zusammenfassung der Safari |
 | Before/After, Link zu skills.sh | übernehmen, Sicherheitshinweis ergänzen |
 | `.cursor/skills`-Pfade | je nach Kurs-Tool anpassen |
 | Rules, AGENTS.md (`rule-files.md`) | Einstieg und Abgrenzung; Aussage "Claude: no native support" korrigieren |
@@ -230,7 +272,7 @@ Neu zu erstellen: Angular Skills, Task 1 bis 3, Muster im Skill, Ablageorte, Her
 
 ## 6. Vorbereitung (Kurs nächste Woche)
 
-1. Übungsprojekt anlegen: Angular 22 mit Nx (`@nx/angular` 24.1.0 erlaubt Angular < 23). Beim Anlegen keine AI-Agent-Konfiguration erzeugen. Dazu ein kleines Backend oder Mock für die Verlage.
+1. Übungsprojekt (`angular-ai-agentic-engineering-workshop`): Angular 22 mit Nx (`@nx/angular` 24.1.0 erlaubt Angular < 23). **Gar kein KI-Setup** im Repo: keine `AGENTS.md`, `CLAUDE.md`, Skill-Ordner, Tool-Regeln oder MCP-Konfiguration. Dazu ein Mock für die Verlage. `@angular/aria` vorinstallieren, damit beide Läufe gleich starten.
 2. Probelauf Task 1 und 2 mit mindestens zwei Tools. Davon hängen Prompt und Scorecard ab.
 3. Lesson und Tasks unter `lessons/` anlegen (Englisch und Deutsch).
-4. Google Slides erstellen. Dafür braucht die `lesson.yml` eine `google_slide_id`.
+4. Google Slides erstellen. Ziel steht in `lessons/01-prompte-engineering/lesson.yml`.
