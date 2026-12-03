@@ -75,7 +75,7 @@ Die Zeiten sind ungeprüfte Richtwerte: zusammen 445 Minuten ohne Pausen, ohne T
 - Seams vorher abstimmen: Auf welcher Ebene wird getestet?
 - Typische Abkürzungen: Test anpassen statt Code, Test überspringen, Snapshot aktualisieren.
 - Wie die Frameworks es halten: Pocock `tdd` (Refactoring gehört dort ins Review), Superpowers verlangt TDD, Spec Kit erzeugt Tests nur auf Wunsch.
-- Angular-Signale, von billig zu teuer: Lint, `ng build`, `ng test` (Vitest), Browser Mode und E2E, Live-Browser. Gebündelt über das Angular CLI MCP (`run_target`) oder einen Projektbefehl.
+- Angular-Signale, von billig zu teuer: Lint, `ng build`, `ng test` (Vitest), Browser Mode und E2E, Live-Browser. Gebündelt über einen Projektbefehl.
 - Aufhänger: Der `angular-developer` verlangt in seiner `SKILL.md` nur `ng build`.
 
 ### 4. Context Engineering
