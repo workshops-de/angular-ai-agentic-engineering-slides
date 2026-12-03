@@ -1,4 +1,4 @@
-title: Preparation
+title: Agent Setup
 position: 0
 category: General
 preparation: true
@@ -8,4 +8,4 @@ always_unlocked: true
 # German translations: *.de.md next to each file, title below
 translations:
   de:
-    title: 'Vorbereitung'
+    title: 'Agent einrichten'

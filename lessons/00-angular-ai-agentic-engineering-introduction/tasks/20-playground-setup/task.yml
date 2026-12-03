@@ -1,4 +1,4 @@
-title: Choose your lessons and focus
+title: Playground Setup
 position: 20
 category: General
 preparation: false
@@ -8,4 +8,4 @@ always_unlocked: true
 # German translations: *.de.md next to each file, title below
 translations:
   de:
-    title: 'Wähle deine Lektionen und Schwerpunkte'
+    title: 'Playground einrichten'
