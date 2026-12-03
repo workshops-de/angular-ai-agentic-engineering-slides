@@ -1,0 +1,1 @@
+- **Mach ihn zu deinem** Ändere nicht den installierten Skill. Installiere ihn ein zweites Mal unter eigenem Namen, ergänze eine Regel deines Teams und vergleiche die Tests, die beide Varianten erzeugen.

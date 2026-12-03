@@ -1,6 +1,6 @@
 Arbeite allein oder zu zweit. Schreib einen Skill für etwas, das du der KI immer wieder erklärst.
 
-- **Idee wählen** Deine eigene Idee ist willkommen. Falls du Anregungen brauchst: Component Review, Schreiben von Commits und Pull Requests, Test-Schreiber, Migration auf Signal Forms, Requirements-Interview oder Nx-Library.
+- **Idee wählen** Deine eigene Idee ist willkommen, und du darfst auch einen Community-Skill unter eigenem Namen anpassen. Falls du Anregungen brauchst: Component Review, Schreiben von Commits und Pull Requests, Test-Schreiber, Migration auf Signal Forms, Requirements-Interview oder Nx-Library.
 
 ---
 

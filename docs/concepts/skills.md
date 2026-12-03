@@ -16,7 +16,7 @@ Am Ende können die Teilnehmenden:
 
 Der Block ist der **Einstieg**: Er setzt kein Wissen über Context Engineering voraus, sondern motiviert es.
 
-## 2. Dramaturgie (ca. 5 Stunden 30 plus Pausen)
+## 2. Dramaturgie (ca. 6 Stunden 15 plus Pausen)
 
 Grundsatz: Wir bauen Fähigkeiten auf und lassen Zeit zum Anwenden und Auswerten. Die Zeiten sind Richtwerte.
 
@@ -41,8 +41,9 @@ Brücke zum nächsten Thema: Formulieren ist Prompt Engineering, die Frage, wann
 | 4 | Kapitel Agent Skills | Was braucht er nur manchmal? | Slides + Demo | 45 |
 | 5 | Prompt-Techniken mit **Task 2** (Technik-Safari) | Wie schreibt man den Inhalt? | Slides + Übung | 75 |
 | 6 | Wohin gehört das? | Prompt, AGENTS.md oder Skill? | Aktivierungs-Slide | 20 |
-| 7 | **Task 3:** Eigenen Skill schreiben und testen | Wie mache ich das selbst? | Übung | 45 |
-| 8 | Skills vorstellen, Abschluss | Was haben die anderen gebaut? | Präsentation | 20 |
+| 7 | Skills from the community mit **Test-Task** (Marmicode, Vitest Browser Mode) | Was muss ich nicht selbst erfinden, und wem vertraue ich? | Slides + Übung | 45 |
+| 8 | **Eigenen Skill** schreiben und testen | Wie mache ich das selbst? | Übung | 45 |
+| 9 | Skills vorstellen, Abschluss | Was haben die anderen gebaut? | Präsentation | 20 |
 
 Regel für die Folien: Die Task-Folie ist immer der Abschluss einer Sektion. Alles zum Lösen steht davor, danach beginnt eine neue Sektion.
 
@@ -273,7 +274,7 @@ Neu zu erstellen: Angular Skills, Task 1 bis 3, Muster im Skill, Ablageorte, Her
 
 ## 6. Vorbereitung (Kurs nächste Woche)
 
-1. Übungsprojekt (`angular-ai-agentic-engineering-workshop`): Angular 22 mit Nx (`@nx/angular` 24.1.0 erlaubt Angular < 23). **Gar kein KI-Setup** im Repo: keine `AGENTS.md`, `CLAUDE.md`, Skill-Ordner, Tool-Regeln oder MCP-Konfiguration. Dazu ein Mock für die Verlage. `@angular/aria` vorinstallieren, damit beide Läufe gleich starten.
+1. Übungsprojekt (`angular-ai-agentic-engineering-workshop`): Angular 22 mit Nx (`@nx/angular` 24.1.0 erlaubt Angular < 23). **Gar kein KI-Setup** im Repo: keine `AGENTS.md`, `CLAUDE.md`, Skill-Ordner, Tool-Regeln oder MCP-Konfiguration. Dazu ein Mock für die Verlage. `@angular/aria` vorinstallieren, damit beide Läufe gleich starten. **Vitest Browser Mode mit Playwright und Chromium** muss für den Test-Task eingerichtet sein, denn der Marmicode-Skill ändert keine Testkonfiguration.
 2. Probelauf Task 1 und 2 mit mindestens zwei Tools. Davon hängen Prompt und Scorecard ab.
 3. Lesson und Tasks unter `lessons/` anlegen (Englisch und Deutsch).
 4. Google Slides erstellen. Ziel steht in `lessons/01-prompte-engineering/lesson.yml`.

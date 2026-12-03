@@ -1,0 +1,1 @@
+- **Make it your own** Do not edit the installed skill. Install it a second time under your own name, add one rule of your team, and compare the tests both versions create.

@@ -1,0 +1,12 @@
+title: Test with a community skill
+position: 25
+category: Prompt Engineering
+preparation: false
+estimated_time_in_minutes: 30
+always_unlocked: false
+git_tag_completed: solution--prompt-engineering-community-skill-test
+
+# German translations: *.de.md next to each file, title below
+translations:
+  de:
+    title: 'Testen mit einem Community-Skill'

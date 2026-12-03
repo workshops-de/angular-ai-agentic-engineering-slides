@@ -1,6 +1,6 @@
 Work alone or in pairs. Write a skill for something you explain to your AI again and again.
 
-- **Pick your idea** Your own idea is welcome. If you need inspiration: component review, commit and pull request writer, test writer, Signal Forms migration, requirements interview or Nx library.
+- **Pick your idea** Your own idea is welcome, and you may also adapt a community skill under your own name. If you need inspiration: component review, commit and pull request writer, test writer, Signal Forms migration, requirements interview or Nx library.
 
 ---
 
