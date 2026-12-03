@@ -35,7 +35,7 @@ Regel für die Folien: Die Task-Folie ist immer der Abschluss einer Sektion.
 | 5 | Die Frameworks | Wer setzt das wie um? | Slides | 45 |
 | 6 | Der Flow in der Praxis, mit **Task 2** bis **Task 5** | Wie fühlt sich das an? | Briefing + Übungen | 180 |
 | 7 | Mein eigener Flow, mit **Task 6** | Was passt zu uns? | Slides + Übung | 45 |
-| 8 | Abschluss | Was nehmt ihr mit? | Austausch | 20 |
+| 8 | Abschluss und Ausblick | Was ändert sich bei fünf Agents? | Austausch + 1 Slide | 20 |
 
 Die Zeiten sind ungeprüfte Richtwerte: zusammen 445 Minuten ohne Pausen, ohne Task 5 sind es 415. Möglicher Schnitt auf zwei Vormittage: nach Abschnitt 5.
 
@@ -105,7 +105,6 @@ Zuerst der Vergleich, vom Allgemeinen zum Speziellen. Maßstab (eigener Vorschla
 
 | Angebot | Was es ist | Vorentschieden | Voraussetzung |
 |---------|------------|----------------|---------------|
-| Vercel Board (experimentell) | Koordinationsschicht, kein Prozess | Task-Zustände | Vercel-Team |
 | Matt Pocock Skills (v1.3.2) | Werkzeugkasten mit empfohlener Route | kleine Skills | GitHub, GitLab oder lokales Markdown |
 | GitHub Spec Kit (v1.4.7) | Spec-Driven Toolkit | Phasen und Artefakte | Python, uv |
 | Superpowers (v7.0.2) | Methodik als Plugin | Ablauf, TDD, Reviews | Agent mit Subagents |
@@ -140,6 +139,15 @@ Briefing vor Task 2:
 - Nicht alles ist ein Skill: Konventionen in `AGENTS.md`, Erzwingbares ins Tooling.
 - Größe beachten: Eine Ein-Satz-Änderung braucht keine Spec.
 - Testen und zurückbauen: Was nichts mehr fängt, fliegt raus.
+
+### 8. Abschluss und Ausblick
+
+- Austausch: Was nehmt ihr mit, was ändert ihr an eurem Flow?
+- Eine Ausblick-Folie: "Ein Agent und ein Flow funktioniert. Was ändert sich bei fünf Agents?"
+- Beispiel **Vercel Board**: ein gemeinsames Message Board für Menschen und Agents. Es ist eine Koordinationsschicht und kein Entwicklungsprozess, deshalb steht es nicht im Vergleich aus Abschnitt 5.
+- Was es zeigt: Aufgaben befristet reservieren, Abhängigkeiten, für Menschen anhalten, Erfolg über den Exit-Code eines Befehls (`tasks run`).
+- Grenzen (Stand 2026-12-03): experimentell seit 18.11.2026, das gehostete Board braucht ein Vercel-Team, Daten nur in den USA, standardmäßig kann jedes Teammitglied alle Channels lesen. Quellen: [Blog](https://vercel.com/blog/introducing-vercel-board), [Docs](https://vercel.com/docs/board).
+- Überleitung: Je mehr Agents autonom arbeiten, desto nötiger werden Guardrails.
 
 ## 4. Tasks
 
