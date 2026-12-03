@@ -1,3 +1,6 @@
 [submodule "ki-software-engineer-slides"]
 	path = ki-software-engineer-slides
 	url = https://github.com/workshops-de/ki-software-engineer-slides.git
+[submodule "sample-solution"]
+	path = sample-solution
+	url = git@github.com:workshops-de/angular-ai-agentic-engineering-workshop.git
