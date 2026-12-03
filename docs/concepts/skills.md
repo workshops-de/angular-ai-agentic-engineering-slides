@@ -16,7 +16,7 @@ Am Ende können die Teilnehmenden:
 
 Der Block ist der **Einstieg**: Er setzt kein Wissen über Context Engineering voraus, sondern motiviert es.
 
-## 2. Dramaturgie (ca. 4 Stunden 45 plus Pausen)
+## 2. Dramaturgie (ca. 4 Stunden 50 plus Pausen)
 
 Grundsatz: Wir bauen Fähigkeiten auf und lassen Zeit zum Anwenden und Auswerten. Die Zeiten sind Richtwerte.
 
@@ -34,19 +34,23 @@ Brücke zum nächsten Thema: Formulieren ist Prompt Engineering, die Frage, wann
 
 | # | Abschnitt | Leitfrage | Form | Min |
 |---|-----------|-----------|------|-----|
-| 0 | Ankommen: AGENTS.md (CLAUDE.md als Anthropic-Variante) | Was gebt ihr der KI heute mit? | Gespräch | 10 |
-| 1 | Das Angular-Team liefert Skills, Briefing zu Task 1 | Was gibt es schon, woran erkenne ich "besser"? | Slides | 20 |
-| 2 | **Task 1:** Gleicher Prompt, mit und ohne Skill | Merkt man einen Unterschied? | Übung + Auswertung | 45 |
-| 3 | **Task 2:** Technik-Safari | Was hat da gewirkt? | Übung in Paaren | 30 |
-| 4 | Prompt-Techniken benennen und ergänzen | Wie heißt das, und was fehlt? | Slides + Diskussion | 30 |
-| 5 | Prompt, AGENTS.md oder Skill | Wohin gehört das? | Aktivierungs-Slide in der Gruppe + Slides | 20 |
-| 6 | Kontext und Context Window (Grundlagen) | Wo landet dieser Text? | Slides | 20 |
-| 7 | Aktivierung, Progressive Disclosure, Kontext auslagern | Warum läuft das Window nicht voll? | Slides mit Abbildungen + Demo | 30 |
-| 8 | Aufbau eines Skills, Standard, Skills im Team | Wie teilen wir das? | Slides + Diskussion | 15 |
-| 9 | **Task 3:** Eigenen Skill schreiben und testen | Wie mache ich das selbst? | Übung | 45 |
-| 10 | Skills vorstellen | Was haben die anderen gebaut? | Präsentation | 20 |
+| 0 | Einstieg und Briefing | Woran erkenne ich "besser"? | Slides | 20 |
+| 1 | **Task 1:** Gleicher Prompt, mit und ohne Skill | Merkt man einen Unterschied? | Übung + Auswertung | 45 |
+| 2 | Brücke: Kontext | Was hat da gewirkt? | Slides | 15 |
+| 3 | Kapitel AGENTS.md | Was soll der Agent immer wissen? | Slides + Verständnisfrage | 25 |
+| 4 | Kapitel Agent Skills | Was braucht er nur manchmal? | Slides + Demo | 45 |
+| 5 | Prompt-Techniken mit **Task 2** (Technik-Safari) | Wie schreibt man den Inhalt? | Slides + Übung | 55 |
+| 6 | Wohin gehört das? | Prompt, AGENTS.md oder Skill? | Aktivierungs-Slide | 20 |
+| 7 | **Task 3:** Eigenen Skill schreiben und testen | Wie mache ich das selbst? | Übung | 45 |
+| 8 | Skills vorstellen, Abschluss | Was haben die anderen gebaut? | Präsentation | 20 |
 
-Bei fünf Vormittagen reicht der Block in den zweiten. Schnitt nach Abschnitt 7.
+Regel für die Folien: Die Task-Folie ist immer der Abschluss einer Sektion. Alles zum Lösen steht davor, danach beginnt eine neue Sektion.
+
+Beide Kapitel folgen demselben Bogen: Problem, Begriff, Aufbau, Wirkung, Standard, Grenzen, Verständnisfrage, Merksatz. Erst nach der Erklärung wird mit dem Mittel gearbeitet (Task 1 ist der bewusste Aufhänger).
+
+Standards, an den Originalquellen geprüft: AGENTS.md von OpenAI im August 2025 veröffentlicht, seit 9. Dezember 2025 Gründungsprojekt der Agentic AI Foundation. Agent Skills im Dezember 2025 als offener Standard veröffentlicht, am 22. Oktober 2026 an die AAIF übergeben.
+
+Bei fünf Vormittagen reicht der Block in den zweiten. Schnitt nach Abschnitt 4.
 
 Abschnitt 6 erklärt nur, was man für Progressive Disclosure braucht: Was liegt im Context Window, und warum ist es begrenzt? Alles Weitere gehört in den folgenden Block Context Engineering.
 
@@ -95,7 +99,7 @@ Merksatz: AGENTS.md gilt bei jeder Aufgabe und bleibt kurz (Konventionen, Befehl
 
 - Oktober 2025: Anthropic führt Agent Skills ein.
 - 18. Dezember 2025: Veröffentlichung als offener Standard (agentskills.io).
-- Später an die Agentic AI Foundation übergeben (Datum vor dem Bau der Slide prüfen).
+- 22. Oktober 2026: Übergabe an die Agentic AI Foundation.
 - Pflichtfelder: `name` (max. 64 Zeichen, wie der Ordner), `description` (max. 1024 Zeichen).
 - Optional: `license`, `compatibility`, `metadata`, `allowed-tools` (experimentell).
 - Ordner: `scripts/`, `references/`, `assets/`.
