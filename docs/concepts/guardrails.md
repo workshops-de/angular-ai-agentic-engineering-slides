@@ -2,7 +2,7 @@
 
 Status: Entwurf zur Abstimmung. Stand: 2026-12-03.
 
-Recherche mit Quellen: [Guardrails für Angular Teams](<../research/reports/Guardrails für Angular Teams.md>). Vorgänger: [Loop Engineering](./loop-engineering.md).
+Recherche mit Quellen: [Guardrails für Angular Teams](<../research/reports/Guardrails für Angular Teams.md>). Vorgänger: [Human in the loop](./human-in-the-loop.md).
 
 Festgelegt: ein Vormittag; Claude Code im Detail, Cursor und Copilot als vollwertige Übertragung (damit arbeiten die meisten Teilnehmenden), OpenCode nur als Referenz; Prüfung von Anforderungen nur kurz als Abgrenzung.
 
