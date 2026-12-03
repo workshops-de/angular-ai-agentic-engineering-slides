@@ -1,0 +1,3 @@
+[submodule "ki-software-engineer-slides"]
+	path = ki-software-engineer-slides
+	url = https://github.com/workshops-de/ki-software-engineer-slides.git
