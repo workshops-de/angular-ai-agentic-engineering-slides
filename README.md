@@ -1,7 +1,7 @@
-# Angular Advanced Workshop – Lessons
+# Angular AI Agentic Engineering Workshop – Lessons
 
-Dieses Repository enthält **nur die Lessons** (Aufgabentexte, Hinweise, Metadaten) für den Angular-Workshop.
-Der Übungscode liegt in [`workshops-de/angular-advanced-workshop`](https://github.com/workshops-de/angular-advanced-workshop),
+Dieses Repository enthält **nur die Lessons** (Aufgabentexte, Hinweise, Metadaten) für den Angular-AI-Agentic-Engineering-Workshop.
+Der Übungscode liegt in [`workshops-de/angular-ai-agentic-engineering-workshop`](https://github.com/workshops-de/angular-ai-agentic-engineering-workshop),
 die Folien in Google Slides.
 
 ## Für wen
@@ -65,5 +65,5 @@ steht oben unter [Einrichtung (einmalig)](#einrichtung-einmalig).
 
 ## Beispiellösungen
 
-Das Submodul [`sample-solution/`](./sample-solution) zeigt auf `workshops-de/angular-workshop`. Jeder Commit
+Das Submodul [`sample-solution/`](./sample-solution) zeigt auf `workshops-de/angular-ai-agentic-engineering-workshop`. Jeder Commit
 dort ist die Lösung zu einer Aufgabe; das passende Tag steht in `task.yml` unter `git_tag_completed`.
