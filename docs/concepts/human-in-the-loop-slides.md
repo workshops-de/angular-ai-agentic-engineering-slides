@@ -690,3 +690,65 @@ Zusätzlich vor dem Bauen: Probelauf Task 1 bis 5 (Konzept, Abschnitt 6). Die Fr
 7. Ergänzungen über das Konzept hinaus behalten: Folien 21, 45, 52?
 8. Beispiele in Claude-Code-Syntax oder zusätzlich für andere Tools (`@skill`)?
 9. `/pr` und `/retro` in die Route aufnehmen?
+
+## Abweichungen beim Bau der Sektionen A bis E (3. Dezember 2026)
+
+Gebaut sind 49 Folien (Positionen 10 bis 58 im Deck, Objekt-IDs `hitl_<Gliederungsnummer>`). Die Planungsfolien 2 bis 9 sind unverändert.
+
+Umfang und Form:
+
+- Nicht gebaut: 5, 21, 36, 45, 52. Der Hinweis zu F1 steht in den Sprechernotizen von Folie 53.
+- Aufzählungen sind gegenüber der Gliederung teils gekürzt oder umformuliert.
+- Folie 6: Beschriftung "Task 2-5".
+- Folie 20: Titel "Why "looks done" is not enough".
+- Folie 24: Grafik "eine Quelle, zwei Quellen" mit dem Satz "Acceptance criteria come from a human." statt Aufzählung.
+- Folie 25: Layout "Title and half body" mit drei Testebenen als Grafik.
+- Folie 35: Zitat mit vorangestelltem "Context engineering:".
+- Folie 51: Punkt "You call every main step yourself".
+
+Korrigiert nach Prüfung an der Originalquelle:
+
+- F16: Das Zitat lautet "... the optimal set of tokens (information) during LLM inference".
+- F19: Superpowers 7.0.2 verlangt Sub-Agents nicht zwingend. Folie 43 sagt "coding agent, best with subagents".
+- F25: Nicht nur der Mensch setzt `done`, sondern auch ein Skript oder eine Agent-Session, die er ausdrücklich anweist.
+- F13: `SKILL.md` verweist auf Testing-Referenzen, verlangt aber keinen Lauf von Tests, Lint oder E2E. `references/` ist weiter ungeprüft.
+- F23: Die Schreibweise der Commands hängt vom Agent ab (`/speckit.specify` oder `/speckit-specify`).
+
+Offen:
+
+- F12: `--no-watch` ist nicht wörtlich in der Doku belegt, das `verify`-Script wurde nicht ausgeführt. `ng lint` braucht ein Lint-Setup.
+- Folie 30: TODO in den Sprechernotizen, der Inhalt der Demo ist nicht entschieden.
+
+Für die Sektionen F bis L:
+
+- F27 und F33: `implement` committet laut `SKILL.md` vor dem Aufruf von `code-review` und committet Korrekturen danach. Das betrifft die Reihenfolge auf Folie 71. `ask-matt` nennt außerdem `/implement-spec`.
+
+## Abweichungen beim Bau der Sektionen F bis L (3. Dezember 2026)
+
+Gebaut sind 40 Folien (Objekt-IDs `hitl_54` bis `hitl_95` ohne 56 und 77). Das Deck hat jetzt 92 Folien. Vor `hitl_01` stehen beim Abschluss nur noch 2 Folien statt 9, die Agenten haben keine davon gelöscht. Die Angaben zu Positionen im Abschnitt A bis E sind dadurch um 7 verschoben.
+
+Zum Abschnitt A bis E: Folie 52 ist im Deck vorhanden. Nicht gebaut sind nur 5, 21, 36 und 45.
+
+Umfang und Form:
+
+- Nicht gebaut: 56 und 77.
+- `/implement-spec`, `/pr` und `/retro` stehen nur als Ausblick auf Folie 55, ohne Übung.
+- Folie 58: Der Punkt zum Anlegen des Branches steht auf Folie 71, weil die Aufgaben `reading-board` erst in Task 4 anlegen.
+- Folie 71: zeigt zusätzlich die Route als Grafik.
+- Folie 80: zeigt die leere Vorlage aus der Aufgabe. Die offenen Punkte aus dem Konzept stehen damit auf keiner Folie.
+- Folie 86: als eigene Faustregel gekennzeichnet, ein Zitat dazu wurde nicht gefunden.
+- Folie 87: Die menschlichen Schritte sind gelbe Kreise ohne Beschriftung, die Erklärung steht darunter.
+- Folie 88: Das Snippet entspricht der Aufgabe. Eine Grenze für Fix-Runden steht nur in den Sprechernotizen.
+- Folie 90: mit ausgefüllter Beispielzeile "Clarify" statt leerer Tabelle.
+
+Korrigiert nach Prüfung an der Originalquelle:
+
+- F31: Die Spec-Vorlage hat keinen Abschnitt für Akzeptanzkriterien, diese entstehen je Ticket. Folie 13 spricht im allgemeinen Ablauf weiter von "spec with acceptance criteria".
+- F33: `SKILL.md` committet vor `code-review` und danach die Korrekturen. Die Doku-Seite zu `implement` beschreibt noch die alte Reihenfolge.
+- F34: Das Zitat lautet "Sub-agent output is a hypothesis, not evidence."
+- F35: Fünf Zustände (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`) und die Kategorien `bug` und `enhancement`.
+
+Offen:
+
+- F36: Das Format passt zur Doku des lokalen Trackers und zur Aufgabe, ein Probelauf wurde nicht durchgeführt.
+- Folie 28 (`ng lint`, `ng build`, `ng test`) und die Aufgaben (`npx nx run-many -t lint test build`) verwenden unterschiedliche Prüfkommandos.
