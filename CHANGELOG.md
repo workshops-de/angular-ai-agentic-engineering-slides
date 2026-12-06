@@ -2,6 +2,13 @@
 
 Alle nennenswerten Änderungen an den Workshop-Lessons. Automatisch aus den Conventional Commits erzeugt (semantic-release).
 
+# [1.3.0](https://github.com/workshops-de/angular-ai-agentic-engineering-slides/compare/v1.2.0...v1.3.0) (2026-12-06)
+
+
+### Features
+
+* update lesson name to "Angular - Road to AI" ([0b82d03](https://github.com/workshops-de/angular-ai-agentic-engineering-slides/commit/0b82d039b5c80be8336e68d95c3df1b6f528fef7))
+
 # [1.2.0](https://github.com/workshops-de/angular-ai-agentic-engineering-slides/compare/v1.1.0...v1.2.0) (2026-12-06)
 
 
