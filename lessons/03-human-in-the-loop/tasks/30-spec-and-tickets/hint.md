@@ -24,4 +24,8 @@ Open the files. Each one describes what to build, what blocks it, its status `re
 
 ---
 
+- **Mark open questions** Tell the agent: "If something in a ticket is unclear, write the open question into the ticket and set the status `needs-triage`." Such tickets are not built yet. With `/triage{:bash}` you can work through the open questions later, answer them and document the answer in the ticket. Only then does the ticket become `ready-for-agent{:bash}`.
+
+---
+
 - **Observe the context** Many tools show the context usage in the chat window. In Claude Code you can run `/context{:bash}`.

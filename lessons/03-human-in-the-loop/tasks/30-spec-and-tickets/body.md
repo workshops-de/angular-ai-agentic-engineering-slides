@@ -16,4 +16,8 @@ Turn the shared understanding into written work orders. Stay in the **same sessi
 
 ---
 
+- **Mark open questions** If a ticket still has open questions, the agent must not set it to `ready-for-agent{:bash}`. It sets the label `needs-triage{:bash}` instead.
+
+---
+
 - **Observe the context** How full is the context window of this session now? What of it would a new session know, and from where?

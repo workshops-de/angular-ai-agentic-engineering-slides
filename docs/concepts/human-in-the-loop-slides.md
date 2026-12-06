@@ -39,14 +39,13 @@ Lesart: Nummern sind Gliederungsnummern, nicht Positionen im Deck. Aufzählungsp
 | D | Context engineering | 32-41 | 10 | Lessons Learned |
 | E | The frameworks | 42-53 | 12 | Lessons Learned |
 | F | Grilling | 54-62 | 9 | **Task 2** |
-| G | Spec and tickets | 63-68 | 6 | **Task 3** |
+| G | Spec and tickets | 63-68, 79-80 | 8 | **Task 3** |
 | H | Implement | 69-74 | 6 | **Task 4** |
 | I | What did the ticket carry? | 75-77 | 3 | Merksatz |
-| J | Triage (optional) | 78-81 | 4 | **Task 5** |
-| K | Your own flow | 82-91 | 10 | **Task 6** |
+| K | Your own flow | 82-91 | 10 | **Task 5** |
 | L | Wrap-up and outlook | 92-95 | 4 | Ausblick |
 
-Summe: 95 Folien. F bis J sind zusammen Abschnitt 6 des Konzepts. Sie sind getrennt, weil nach jeder Task-Folie ein neuer Section header beginnt.
+Summe: 93 Folien in der Gliederung, 90 im Deck. F bis I sind zusammen Abschnitt 6 des Konzepts. Sie sind getrennt, weil nach jeder Task-Folie ein neuer Section header beginnt.
 
 ## A. Human in the loop (Motivation)
 
@@ -90,7 +89,7 @@ Neu. Die Zuordnung Zeile zu Zeile ist eine eigene Setzung, in die Sprechernotize
 Visual: keines. Neu. Prüfen: F1.
 
 **6 · Title only · Our journey**
-Visual: Zeitstrahl im Stil von [pe_03](https://docs.google.com/presentation/d/1sgePeOKNflQNjeb-yKpuFB0yiTkLkbdRK1igGSzsek4/edit#slide=id.pe_03): Flow (Task 1), Tests, Context, Frameworks, Practice (Task 2-5), Your flow (Task 6). Hinweis auf dem Rand: "Not today: guardrails, unattended runs".
+Visual: Zeitstrahl im Stil von [pe_03](https://docs.google.com/presentation/d/1sgePeOKNflQNjeb-yKpuFB0yiTkLkbdRK1igGSzsek4/edit#slide=id.pe_03): Flow (Task 1), Tests, Context, Frameworks, Practice (Task 2-4), Your flow (Task 5). Hinweis auf dem Rand: "Not today: guardrails, unattended runs".
 Neu, Stil übernommen.
 
 **7 · Main point · Which decision would you never hand to an agent?**
@@ -396,7 +395,7 @@ Leitfrage: Wie fühlt es sich an, vor dem Bauen befragt zu werden?
 Neu.
 
 **55 · Title only · The route we take**
-Visual: `/grill-with-docs → /to-spec → /to-tickets → /implement (tdd, code-review)`, seitlicher Einstieg `foreign report → /triage`. Diese Grafik kommt in G, H, J mit markierter Position wieder.
+Visual: `/grill-with-docs → /to-spec → /to-tickets → /implement (tdd, code-review)`, seitlicher Einstieg `open questions → /triage`. Diese Grafik kommt in G, H mit markierter Position wieder.
 Neu. Prüfen: F27.
 
 **56 · Title and body · Read before you install**
@@ -468,6 +467,18 @@ Neu. Prüfen: F32.
 
 Neu.
 
+**79 · Title only · Open questions get a label** (zwischen 67 und 68 eingebaut)
+- Unclear ticket: status needs-triage
+- Not built until the question is answered
+- The answer is written into the ticket
+
+Visual: Route mit Markierung `/triage`, Zustände `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. Keine Übung, die Task-Folie 68 folgt direkt.
+Angepasst. Prüfen: F35.
+
+**80 · Code Window Explanation · A ticket with an open question**
+Ticketdatei aus `issues/` mit Status `needs-triage`, Open question, Why it blocks, Who can answer. Erklärung: FILE, SET BY, RUN, OWNER.
+Angepasst. Prüfen: F36. TODO: Dateiaufbau mit Probelauf von `/to-tickets` bestätigen.
+
 **68 · Tasks 1 · Spec and tickets**
 Task 3. In den Notizen: dieselbe Session wie Task 2, am Ende den Füllstand des Context Window ablesen. Neu.
 
@@ -515,38 +526,13 @@ Neu.
 **77 · Main point · A ticket is only as good as what is written in it.**
 Neu.
 
-## J. Triage (optional)
-
-Leitfrage: Was passiert mit Meldungen, die nicht aus dem eigenen Flow stammen?
-
-Die Sektion ist am Stück überspringbar.
-
-**78 · Section header · Feedback from outside**
-"Optional: triage"
-Neu.
-
-**79 · Title only · A second way into the flow**
-- Bugs and wishes from others arrive unprepared
-- Triage turns them into a decision
-- Not for tickets from your own flow
-
-Visual: Route mit Markierung `/triage`, Zustände `needs-info`, `ready-for-agent`, `ready-for-human`.
-Neu. Prüfen: F35.
-
-**80 · Code Window Explanation · A report in local tracking**
-Kurzes Beispiel einer Meldung als Markdown-Datei (Was getan, was erwartet, was passiert). Erklärung: FILE location, SHORT on purpose, OWNER decides.
-Neu. Prüfen: F36.
-
-**81 · Tasks 1 · Triage**
-Task 5 (optional). Neu.
-
 ## K. Your own flow
 
 Leitfrage: Was passt zu uns?
 
 **82 · Section header · Your own flow**
 "What fits your team?"
-Muss auch ohne Task 5 passen. Neu.
+Neu.
 
 **83 · Main point · Borrow the mechanisms, own the process.**
 Auswertung vorher mündlich, Rückgriff auf Folie 7. Neu.
@@ -577,7 +563,7 @@ Wiederverwendet: [ki 07-agents-skills Tasks](../../ki-software-engineer-slides/l
 
 **88 · Code Window Explanation · A skill that ends in a check**
 Ausschnitt `SKILL.md`: letzter Schritt `ng build` und Tests, Grenze für Fix-Runden, Stopp und Rückfrage bei Fehlschlag. Erklärung: CHECK, STOP, LIMIT, ASK.
-Neu. Nötig für Task 6.
+Neu. Nötig für Task 5.
 
 **89 · Title and body · Test your flow, then trim it**
 - Plant a bug: does a step catch it?
@@ -589,10 +575,10 @@ Bezug: [pe_25](https://docs.google.com/presentation/d/1sgePeOKNflQNjeb-yKpuFB0yi
 
 **90 · Title only · Your flow on one page**
 Visual: leere Tabelle `Step | Artifact | Check | Stop condition | Decision`.
-Neu. Nötig für Task 6.
+Neu. Nötig für Task 5.
 
 **91 · Tasks 1 · Your own flow**
-Task 6. Neu.
+Task 5. Neu.
 
 ## L. Wrap-up and outlook
 
@@ -603,7 +589,7 @@ Leitfrage: Was ändert sich bei fünf Agents?
 Neu.
 
 **93 · Main point · What will you change in your flow on Monday?**
-Austausch, inklusive Auswertung Task 6. Neu.
+Austausch, inklusive Auswertung Task 5. Neu.
 
 **94 · Lessons Learned · Human in the loop**
 - Know artifact, check, stop and decision
@@ -669,13 +655,13 @@ Vor dem Bauen an der Originalquelle bestätigen. In dieser Gliederung wurde nich
 | F37 | 89 | 56 % stammt aus einem Eval (Next.js 16, Jan. 2026), so kennzeichnen | Vercel-Blog |
 | F38 | 95 | Status, Datum, Datenregion, Leserechte, `tasks run` | vercel.com/docs/board |
 
-Zusätzlich vor dem Bauen: Probelauf Task 1 bis 5 (Konzept, Abschnitt 6). Die Frameworks wurden laut Bericht weder installiert noch ausgeführt.
+Zusätzlich vor dem Bauen: Probelauf Task 1 bis 4 (Konzept, Abschnitt 6). Die Frameworks wurden laut Bericht weder installiert noch ausgeführt.
 
 ## Selbstprüfung (didactics.md)
 
-- Begriffe vor den Tasks erklärt: Loop und Gates (B), Grilling (F), Spec und Slices (G), Review (H), Triage (J), Sizing und Prüfschritt (K).
-- Nach jeder Task-Folie (17, 62, 68, 74, 81, 91) folgt ein Section header.
-- Merksatz-Folien: B, C, D, E, I (als Main point), L. Die Sektionen F, G, H, J und K haben vor der Task keine eigene Lessons-Learned-Folie, um die Übungen nicht aufzublähen.
+- Begriffe vor den Tasks erklärt: Loop und Gates (B), Grilling (F), Spec und Slices (G), Review (H), Triage (in G), Sizing und Prüfschritt (K).
+- Nach jeder Task-Folie (17, 62, 68, 74, 91) folgt ein Section header.
+- Merksatz-Folien: B, C, D, E, I (als Main point), L. Die Sektionen F, G, H und K haben vor der Task keine eigene Lessons-Learned-Folie, um die Übungen nicht aufzublähen.
 - "Standard" fehlt weitgehend, weil es für Loop, TDD-Flow und Context Engineering keinen gibt. Folie 11 sagt das ausdrücklich.
 - 4-MAT: In I fehlt bewusst Wie und Was-wäre-wenn (reine Auswertung).
 
@@ -699,7 +685,7 @@ Umfang und Form:
 
 - Nicht gebaut: 5, 21, 36, 45, 52. Der Hinweis zu F1 steht in den Sprechernotizen von Folie 53.
 - Aufzählungen sind gegenüber der Gliederung teils gekürzt oder umformuliert.
-- Folie 6: Beschriftung "Task 2-5".
+- Folie 6: Beschriftung "Task 2-4" (nach Umbau vom 6. Dezember 2026).
 - Folie 20: Titel "Why "looks done" is not enough".
 - Folie 24: Grafik "eine Quelle, zwei Quellen" mit dem Satz "Acceptance criteria come from a human." statt Aufzählung.
 - Folie 25: Layout "Title and half body" mit drei Testebenen als Grafik.
@@ -735,7 +721,7 @@ Umfang und Form:
 - `/implement-spec`, `/pr` und `/retro` stehen nur als Ausblick auf Folie 55, ohne Übung.
 - Folie 58: Der Punkt zum Anlegen des Branches steht auf Folie 71, weil die Aufgaben `reading-board` erst in Task 4 anlegen.
 - Folie 71: zeigt zusätzlich die Route als Grafik.
-- Folie 80: zeigt die leere Vorlage aus der Aufgabe. Die offenen Punkte aus dem Konzept stehen damit auf keiner Folie.
+- Folie 80: siehe Umbau vom 6. Dezember 2026.
 - Folie 86: als eigene Faustregel gekennzeichnet, ein Zitat dazu wurde nicht gefunden.
 - Folie 87: Die menschlichen Schritte sind gelbe Kreise ohne Beschriftung, die Erklärung steht darunter.
 - Folie 88: Das Snippet entspricht der Aufgabe. Eine Grenze für Fix-Runden steht nur in den Sprechernotizen.
@@ -752,3 +738,15 @@ Offen:
 
 - F36: Das Format passt zur Doku des lokalen Trackers und zur Aufgabe, ein Probelauf wurde nicht durchgeführt.
 - Folie 28 (`ng lint`, `ng build`, `ng test`) und die Aufgaben (`npx nx run-many -t lint test build`) verwenden unterschiedliche Prüfkommandos.
+
+## Umbau vom 6. Dezember 2026: Triage ohne eigene Task
+
+Die Task `50-triage` entfällt, Triage gehört zu Spec and tickets: Tickets mit offenen Fragen bekommen das Label `needs-triage`, `/triage` klärt und dokumentiert sie später. Aus der Task-Nummerierung folgt: Task 6 heißt jetzt Task 5.
+
+Änderungen im Deck (90 Folien statt 92):
+
+- Gelöscht: `hitl_78` (Section header "Feedback from outside") und `hitl_81` (Task-Folie Triage).
+- Verschoben in Sektion G, zwischen `hitl_67` und die Task-Folie `hitl_68`: `hitl_79` (neu "Open questions get a label") und `hitl_80` (neu "A ticket with an open question"). Die Task-Folie bleibt die letzte der Sektion.
+- Angepasst: Folie 6 (`hitl_06`, "Task 2-4" und "Task 5"), Route `hitl_55` ("open questions"), Sprechernotizen von `hitl_55`, `hitl_79`, `hitl_80`, `hitl_90`, `hitl_92`, `hitl_93`.
+- Die Gliederungsnummern oben blieben unverändert, weil sie die Objekt-IDs (`hitl_<Nr>`) abbilden. Die Position im Deck liegt ab `hitl_82` um 2 niedriger.
+- Offen: F36 (Dateiaufbau des Tickets mit `needs-triage`) ist nicht per Probelauf bestätigt, TODO in den Notizen von `hitl_80`. Die Notizen von `hitl_68` verweisen weiter auf den Lesson-Pfad `lessons/02-human-in-the-loop`, der Ordner heißt `03-human-in-the-loop`; das habe ich nicht angefasst.

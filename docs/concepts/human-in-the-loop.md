@@ -35,11 +35,11 @@ Regel für die Folien: Die Task-Folie ist immer der Abschluss einer Sektion.
 | 3 | Test-Driven Development im Agentic Flow | Wer sagt "done"? | Slides + Demo | 40 |
 | 4 | Context Engineering | Was muss in welche Session? | Slides + Verständnisfrage | 40 |
 | 5 | Die Frameworks | Wer setzt das wie um? | Slides | 45 |
-| 6 | Der Flow in der Praxis, mit **Task 2** bis **Task 5** | Wie fühlt sich das an? | Briefing + Übungen | 180 |
-| 7 | Mein eigener Flow, mit **Task 6** | Was passt zu uns? | Slides + Übung | 45 |
+| 6 | Der Flow in der Praxis, mit **Task 2** bis **Task 4** | Wie fühlt sich das an? | Briefing + Übungen | 150 |
+| 7 | Mein eigener Flow, mit **Task 5** | Was passt zu uns? | Slides + Übung | 45 |
 | 8 | Abschluss und Ausblick | Was ändert sich bei fünf Agents? | Austausch + 1 Slide | 20 |
 
-Die Zeiten sind ungeprüfte Richtwerte: zusammen 445 Minuten ohne Pausen, ohne Task 5 sind es 415. Möglicher Schnitt auf zwei Vormittage: nach Abschnitt 5.
+Die Zeiten sind ungeprüfte Richtwerte: zusammen 415 Minuten ohne Pausen. Möglicher Schnitt auf zwei Vormittage: nach Abschnitt 5.
 
 ## 3. Inhalte je Abschnitt
 
@@ -127,7 +127,7 @@ Briefing vor Task 2:
 ```
 /grill-with-docs  →  /to-spec  →  /to-tickets  →  /implement (tdd, code-review)
                                                       ↑
-                              fremde Meldung  →  /triage
+                         offene Fragen  →  /triage
 ```
 
 - Installation als Kopie ins Projekt: `npx skills@latest add mattpocock/skills -a <agent>`. Nicht zusätzlich als Plugin, sonst ist jeder Skill doppelt da.
@@ -183,7 +183,7 @@ Neue Session, `/grill-with-docs` mit derselben Anforderung. Fragen beantworten, 
 
 ### Task 3: Spec und Tickets (30 min)
 
-In derselben Session `/to-spec`, dann `/to-tickets`. Spec lesen und korrigieren. Den Ticketschnitt prüfen: Ist jedes Ticket für sich vorführbar? Erst dann freigeben.
+In derselben Session `/to-spec`, dann `/to-tickets`. Spec lesen und korrigieren. Den Ticketschnitt prüfen: Ist jedes Ticket für sich vorführbar? Erst dann freigeben. Tickets mit offenen Fragen bekommen das Label `needs-triage`; `/triage` dient dazu, diese Fragen später zu klären und zu dokumentieren.
 
 Context-Beobachtung: Wie voll ist das Context Window jetzt?
 
@@ -193,11 +193,7 @@ Je Ticket neue Session und `/implement`. Nach jedem Ticket Tests, Review-Befunde
 
 Auswertung: Was war ohne das Gesprächswissen im Ticket enthalten, was fehlte? Vergleich mit Task 1.
 
-### Task 5: Triage (30 min, optional)
-
-Partner:in testet die App und schreibt eine knappe Meldung (Bug oder Wunsch) als Datei ins lokale Tracking. Die Besitzer:in führt `/triage` aus und entscheidet. `/triage` ist nur für Meldungen gedacht, die nicht aus dem eigenen Flow stammen.
-
-### Task 6: Mein eigener Flow (45 min)
+### Task 5: Mein eigener Flow (45 min)
 
 1. Den Flow für das eigene Team skizzieren: je Schritt Artefakt, Prüfung, Stoppbedingung, Entscheidung.
 2. Einen Schritt streichen, ändern oder ergänzen.
@@ -217,7 +213,7 @@ Partner:in testet die App und schreibt eine knappe Meldung (Bug oder Wunsch) als
 1. Übungsprojekt: Buchsuche (API oder Mock), `@angular/cdk` für Drag and Drop vorinstalliert, Vitest eingerichtet, ein Projektbefehl für alle Prüfungen.
 2. Tastaturbedienung beim CDK Drag and Drop prüfen, bevor sie Akzeptanzkriterium wird.
 3. Pocock-Skills auf einen Commit festlegen (`skills-lock.json`).
-4. Probelauf Task 1 bis 5 mit mindestens zwei Tools, auch um die Zeiten zu prüfen.
+4. Probelauf Task 1 bis 4 mit mindestens zwei Tools, auch um die Zeiten zu prüfen.
 5. Lesson und Tasks unter `lessons/` anlegen (Englisch und Deutsch), Google Slides erstellen.
 
 ## 7. Offene Punkte

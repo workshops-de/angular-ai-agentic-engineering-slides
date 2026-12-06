@@ -24,4 +24,8 @@
 
 ---
 
+- **Offene Fragen markieren** Sag dem Agenten: "Wenn in einem Ticket etwas unklar ist, schreibe die offene Frage ins Ticket und setze den Status `needs-triage`." Solche Tickets werden noch nicht gebaut. Mit `/triage{:bash}` kannst du die offenen Fragen später abarbeiten, beantworten und die Antwort im Ticket dokumentieren. Erst danach wird das Ticket `ready-for-agent{:bash}`.
+
+---
+
 - **Kontext beobachten** Viele Tools zeigen die Kontextnutzung im Chatfenster an. In Claude Code kannst du `/context{:bash}` ausführen.

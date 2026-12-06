@@ -16,4 +16,8 @@ Mach aus dem gemeinsamen Verständnis schriftliche Aufträge. Bleib in **derselb
 
 ---
 
+- **Offene Fragen markieren** Hat ein Ticket noch offene Fragen, darf der Agent es nicht auf `ready-for-agent{:bash}` setzen. Er vergibt stattdessen das Label `needs-triage{:bash}`.
+
+---
+
 - **Kontext beobachten** Wie voll ist das Context Window dieser Session jetzt? Was davon wüsste eine neue Session, und woher?
