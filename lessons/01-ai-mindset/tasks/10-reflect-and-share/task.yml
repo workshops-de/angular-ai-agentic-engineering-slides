@@ -1,0 +1,11 @@
+title: Reflect and share
+position: 10
+category: AI Mindset
+preparation: false
+estimated_time_in_minutes: 30
+always_unlocked: false
+
+# German translations: *.de.md next to each file, title below
+translations:
+  de:
+    title: 'Reflektieren und austauschen'
