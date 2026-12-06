@@ -1,6 +1,6 @@
 Work alone or in pairs. Write a skill for something you explain to your AI again and again.
 
-- **Pick your idea** Your own idea is welcome, and you may also adapt a community skill under your own name. If you need inspiration: component review, commit and pull request writer, test writer, Signal Forms migration, requirements interview or Nx library.
+- **Pick your idea** Your own idea is welcome, and you may also adapt a community skill under your own name. A small task is enough, but describe it as concretely as you can. If you need inspiration: a code review skill that works along the SOLID principles, a commit and pull request writer, a test writer, a Signal Forms migration or a requirements interview. Skills for work that a code generator does better (for example scaffolding a library) are a poor fit.
 
 ---
 
@@ -8,7 +8,7 @@ Work alone or in pairs. Write a skill for something you explain to your AI again
 
 ---
 
-- **Write the skill** Create a short `SKILL.md` and move details to `references/`. Use at least two patterns from the Technique Safari.
+- **Write the skill** Create a short `SKILL.md` and move details to `references/`. Use at least two patterns from the Technique Safari. **Write the instructions yourself, without AI.** Decide what exactly the skill should check or do, in which order and what a good result looks like. The more concrete your description, the better the skill.
 
 ---
 
