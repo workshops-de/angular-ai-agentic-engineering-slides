@@ -2,6 +2,13 @@
 
 Alle nennenswerten Änderungen an den Workshop-Lessons. Automatisch aus den Conventional Commits erzeugt (semantic-release).
 
+# [1.2.0](https://github.com/workshops-de/angular-ai-agentic-engineering-slides/compare/v1.1.0...v1.2.0) (2026-12-06)
+
+
+### Features
+
+* reorder lessons ([8424a29](https://github.com/workshops-de/angular-ai-agentic-engineering-slides/commit/8424a296f0f1aeb6af121c3c15dbc43177e4abc4))
+
 # [1.1.0](https://github.com/workshops-de/angular-ai-agentic-engineering-slides/compare/v1.0.0...v1.1.0) (2026-12-06)
 
 
