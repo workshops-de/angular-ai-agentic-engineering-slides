@@ -2,6 +2,15 @@
 
 Alle nennenswerten Änderungen an den Workshop-Lessons. Automatisch aus den Conventional Commits erzeugt (semantic-release).
 
+# [1.4.0](https://github.com/workshops-de/angular-ai-agentic-engineering-slides/compare/v1.3.0...v1.4.0) (2026-12-06)
+
+
+### Features
+
+* enhance skill writing instructions and examples for clarity ([0d4e3f6](https://github.com/workshops-de/angular-ai-agentic-engineering-slides/commit/0d4e3f652237ea9dec8b560d7ae8b03d3b3c062a))
+* remove triage task and add new task for designing own flow ([ecf6182](https://github.com/workshops-de/angular-ai-agentic-engineering-slides/commit/ecf618278c9cd9dc3aaea8a3deda130cea124496))
+* update task structure and remove optional triage task ([55d68c9](https://github.com/workshops-de/angular-ai-agentic-engineering-slides/commit/55d68c9799d001c331805323667e27d857b8bfa4))
+
 # [1.3.0](https://github.com/workshops-de/angular-ai-agentic-engineering-slides/compare/v1.2.0...v1.3.0) (2026-12-06)
 
 
